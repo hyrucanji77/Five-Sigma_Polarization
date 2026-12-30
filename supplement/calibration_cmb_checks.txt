@@ -8,7 +8,10 @@ Planck 90+220 minus 150+220 = -0.458 deg, local |Z| = 2.602273
 Without 220 GHz, central difference = -0.462 deg
 Illustrative two-plane reionization/recombination angle ratio 3.89809053256e-09
 Unwrapped contrast divided by true recombination angle 0.999999996102
+Signal and instrumental noise only [45, Sec. 3]:
 Forecast S/N for errors 0.05, 0.06, 0.03, 0.02 deg: 5.60000, 4.66667, 9.33333, 14.00000
+Foreground residuals [45, Sec. 4]: error 0.09 deg, expected S/N 3.11111
+ell_min=6, no foreground residuals [45, Fig. 2]: error 0.10 deg, expected S/N 2.80000
 Periodic exact potentials: zero face periods, homogeneous magnetic part vanishes
 Two-screen EB covariance and common offset cancellation passed
 Stress, normal traction and chiral energy bound passed for 288 cases

@@ -1,6 +1,6 @@
 # Annotated source index
 
-The numbers follow the 46 references in version 3.1. Links lead to publication records, preprints or research manuscripts. The full text of reference [41] accompanies the article PDF. Other source documents are available subject to the terms of the respective publishers.
+The numbers follow the 46 references in version 3.2. Links lead to publication records, preprints or research manuscripts. The full text of reference [41] accompanies the article PDF. Other source documents are available subject to the terms of the respective publishers.
 
 [Return to the computation guide](README.md) · [CSV index](reference_index.csv)
 
@@ -272,7 +272,7 @@ Section 14.4, equation (14.11). Connection, kinetic form and coupling assignment
 
 B. D. Sherwin and T. Namikawa. Monthly Notices of the Royal Astronomical Society, 520, 3298–3304, 2023.
 
-Recombination and reionization as distinct sources of polarization. A common angle offset cancels in their difference. Section 3 and Figure 1 give the 0.05° order-of-magnitude precision for a LiteBIRD-like satellite, with performance conditional on delensing and foreground control.
+Recombination and reionization as distinct sources of polarization. A common angle offset cancels in their difference. Section 3 and Figures 1–2 give the 0.05° benchmark for CMB signal and instrumental noise, and a separate estimate of order 0.10° when ℓ < 6 is excluded, depending on delensing. Section 4 and Figure 2 give the conservative estimate of order 0.09° with residual foreground power. The two alternatives are evaluated separately.
 
 ### 46. [Planck 2018 results. VI. Cosmological parameters](https://doi.org/10.1051/0004-6361/201833910)
 

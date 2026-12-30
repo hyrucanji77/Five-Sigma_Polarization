@@ -69,8 +69,18 @@ def screens():
     delta=.28*(1-ratio)
     forecasts=[delta/sd for sd in [.05,.06,.03,.02]]
     near(forecasts[0],5.60,1.e-8)
+    print("Signal and instrumental noise only [45, Sec. 3]:")
     print("Forecast S/N for errors 0.05, 0.06, 0.03, 0.02 deg:",
           ", ".join(f"{x:.5f}" for x in forecasts))
+    # These are separate total uncertainties, never additive noise components.
+    # The low-multipole estimate is representative and depends on delensing.
+    for scenario,sd,expected in [
+        ("Foreground residuals [45, Sec. 4]", .09, 28/9),
+        ("ell_min=6, no foreground residuals [45, Fig. 2]", .10, 2.8)]:
+        sn=delta/sd
+        near(sn,expected*(1-ratio))
+        print(f"{scenario}: error {sd:.2f} deg, expected S/N {sn:.5f}")
+    near(np.round([delta/.05,delta/.09,delta/.10],1),[5.6,3.1,2.8])
     # A global periodic potential implies zero total flux through each 2-torus.
     # Verify cancellation in three discrete planes and invert the homogeneous
     # flux map to show that the three zero periods force all components to zero.

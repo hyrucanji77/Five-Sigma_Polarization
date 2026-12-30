@@ -60,5 +60,3 @@ On macOS, use `shasum -a 256 -c SHA256SUMS` for both hash checks. Run Python wit
 Cite Henry Arellano-Peña, *What Does a Five-Sigma Polarization Rotation Identify? Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION*, version 3.3 (2026), together with the Git commit used for reproduction.
 
 © 2026 Henry Arellano-Peña. The article and original computational supplement are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each cited work retains its own terms.
-
-[Previous article, version 3.2](TCGS_Cosmic_Birefringence_v3_2.pdf)

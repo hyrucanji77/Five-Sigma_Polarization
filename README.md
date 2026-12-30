@@ -1,7 +1,11 @@
 # What Does a Five-Sigma Polarization Rotation Identify?
 
 **Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION**  
-Henry Arellano-Peña · Computational supplement · Version 3.2 · 29 December 2026
+Henry Arellano-Peña · Article and computational supplement · Version 3.2 · 29 December 2026
+
+**[Read the article (PDF, 51 pages)](TCGS_Cosmic_Birefringence_v3_2.pdf)** · [Download the PDF](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_v3_2.pdf)
+
+The PDF contains the six manuscripts cited as [13], [31] and [41]–[44], along with the complete verification package. Download the file and use a PDF reader with an attachments panel to open them.
 
 The joint angle and the radio contribution answer different questions. Under the baseline calibration assumptions, the common angle is 0.2801° ± 0.0566°. A separate comparison of equal angles against zero mean radio rotation gives a maximized likelihood ratio of 1.563. It falls to 1.088 when the trial radio offset width is 1°.
 
@@ -48,4 +52,4 @@ On macOS, use `shasum -a 256 -c SHA256SUMS` for both hash checks. Run Python wit
 
 Cite Henry Arellano-Peña, *What Does a Five-Sigma Polarization Rotation Identify? Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION*, version 3.2 (2026), together with the Git commit used for reproduction.
 
-© 2026 Henry Arellano-Peña. The original computational supplement is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each cited work retains its own terms. The manuscript and source PDFs are supplied separately.
+© 2026 Henry Arellano-Peña. The article and original computational supplement are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each cited work retains its own terms.

@@ -1,13 +1,19 @@
 # What Does a Five-Sigma Polarization Rotation Identify?
 
 **Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION**  
-Henry Arellano-Peña · Computational supplement · Version 3.3 · 29 December 2026
+Henry Arellano-Peña · Article and computational supplement · Version 3.3 · 29 December 2026
+
+**[Read the article (PDF, 55 pages)](TCGS_Cosmic_Birefringence_v3_3.pdf)** · [Download the PDF](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_v3_3.pdf)
+
+The PDF contains the six manuscripts cited as [13], [31] and [41]–[44], along with the complete verification package. Download the file and use a PDF reader with an attachments panel to open them.
+
+[Exact computational snapshot](https://github.com/hyrucanji77/Five-Sigma_Polarization/tree/411590512d7a9e4e1133b34e87348464c683ff6f) · [Verification ZIP](TCGS_Cosmic_Birefringence_Verification_v3_3.zip) · [Article and ZIP checksums](SHA256SUMS)
 
 The joint angle and the radio contribution answer different questions. Under the baseline calibration assumptions, the common angle is 0.2801° ± 0.0566°. A separate comparison of equal angles against zero mean radio rotation gives a maximized likelihood ratio of 1.563. It falls to 1.088 when the trial radio offset width is 1°.
 
 Version 3.3 compares a within-field radio redshift difference with the CMB angle difference between recombination and reionization. For a specified profile with one common amplitude, the joint test eliminates the unknown optical coupling and permits a separate common angle offset for each survey. Differential calibration and the relation between source geometry and redshift still require independent checks.
 
-[Verification ZIP](TCGS_Cosmic_Birefringence_Verification_v3_3.zip) · [Reading guide](Review_notes.md) · [Verification programs](supplement/) · [Numerical tables](supplement/results/) · [Integrity manifest](supplement/SHA256SUMS) · [Annotated references](REFERENCES.md) · [Reference data](reference_index.csv)
+[Reading guide](Review_notes.md) · [Verification programs](supplement/) · [Numerical tables](supplement/results/) · [Integrity manifest](supplement/SHA256SUMS) · [Annotated references](REFERENCES.md) · [Reference data](reference_index.csv)
 
 ## Reproduce the results
 

@@ -1,0 +1,51 @@
+# What Does a Five-Sigma Polarization Rotation Identify?
+
+**Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION**  
+Henry Arellano-Peña · Computational supplement · Version 3.1 · 29 December 2026
+
+The joint angle and the radio contribution answer different questions. Under the baseline calibration assumptions, the common angle is 0.2801° ± 0.0566°. A separate comparison of equal angles against zero mean radio rotation gives a maximized likelihood ratio of 1.563. It falls to 1.088 when the trial radio offset width is 1°.
+
+[Verification programs](supplement/) · [Numerical tables](supplement/results/) · [Integrity manifest](supplement/SHA256SUMS) · [Annotated references](REFERENCES.md) · [Reference data](reference_index.csv)
+
+## Reproduce the results
+
+Download and extract the repository ZIP or clone it. Run the following commands in the root directory with Python 3.12. The reference environment used Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0. These are POSIX shell commands.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+cd supplement
+sha256sum -c SHA256SUMS
+python -m pip install -r requirements.txt
+python verify_birefringence.py
+python verify_calibration_cmb.py
+python verify_constitutive_closure.py
+python verify_readout.py
+python verify_reciprocal_bvp.py
+sha256sum -c SHA256SUMS
+```
+
+On macOS, use `shasum -a 256 -c SHA256SUMS` for both hash checks. Run Python with assertions enabled. Check integrity before running the scripts because the first two regenerate the seven CSVs. The second hash check compares the regenerated tables with the reference bytes. Minor floating-point differences are possible on other platforms.
+
+## Which program checks each result?
+
+| Program | Tests | Recorded output |
+| --- | --- | --- |
+| [verify_birefringence.py](supplement/verify_birefringence.py) | Gaussian combinations and ratio intervals, angular harmonics, synthetic trials and carrier restrictions | [Main checks](supplement/verified_output.txt) |
+| [verify_calibration_cmb.py](supplement/verify_calibration_cmb.py) | Radio sensitivity, both Jackson estimates, ACT split, CMB forecast, torus periods, covariance and stress | [Calibration and CMB](supplement/calibration_cmb_checks.txt) |
+| [verify_constitutive_closure.py](supplement/verify_constitutive_closure.py) | Response normalization, traces, boundary signs, source profiles and the three-bin test | [Constitutive checks](supplement/constitutive_checks.txt) |
+| [verify_readout.py](supplement/verify_readout.py) | Paired field and excitation derivatives, transverse waves, stationary elimination and the speed bound | [Response checks](supplement/readout_checks.txt) |
+| [verify_reciprocal_bvp.py](supplement/verify_reciprocal_bvp.py) | The two V10.16 meshes, conformal ambiguity and prescribed-current solutions | [Boundary checks](supplement/bvp_checks.txt) |
+
+## Scope of the calculations
+
+- The observational inputs are published summaries. The programs require no CMB maps, survey catalogues or external data services. The [2,000 paired trials](supplement/results/simulation.csv) use synthetic data with seed 20261229.
+- For the specified nonzero homogeneous pairing, the two-epoch ratio is about 3.8981 × 10⁻⁹. A true recombination angle of 0.28° gives an expected signal-to-noise ratio of 5.6 at a forecast uncertainty of 0.05°. The exact homogeneous torus case gives zero rotation at both epochs, making the ratio undefined.
+- Appendix E derives a conditional local speed bound for isotropic stationary elimination. The numerical program checks 512 examples, ten equality cases and a direction-dependent counterexample. The 0.487498% endpoint bound assumes the stated mechanism supplies the entire 0.28° rotation. The calculation makes no measurement of a speed change.
+- No optical coupling is fitted to the rotational signal. The source problem uses specified geometry and boundary data. Reference [13] supplies the sign convention and the geometric test input.
+
+## Attribution
+
+Cite Henry Arellano-Peña, *What Does a Five-Sigma Polarization Rotation Identify? Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION*, version 3.1 (2026), together with the Git commit used for reproduction.
+
+© 2026 Henry Arellano-Peña. The original computational supplement is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each cited work retains its own terms. The manuscript and source PDFs are supplied separately.

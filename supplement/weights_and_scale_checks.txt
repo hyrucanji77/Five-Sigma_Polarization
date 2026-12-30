@@ -1,0 +1,13 @@
+Synthetic 312-field validation, seed 20261230 trials 2000
+Table 5: optimal weight ratio 1, first-order SD 1.4929202 deg
+Cell product amplitudes [0.05692751 0.01897584] transverse variances [0.00133661 0.00421598]
+Observed/predicted transverse variance by stratum [0.95319868 0.9712141 ]
+equal weight ratio, linear SD, bias, SD, RMSE 1.0000000 1.1258676 0.0076282 1.1028556 1.1026063
+count_only weight ratio, linear SD, bias, SD, RMSE 0.3055556 0.7605141 0.0122773 0.7392944 0.7392115
+inverse_D weight ratio, linear SD, bias, SD, RMSE 0.3170345 0.7644527 0.0121843 0.7431278 0.7430419
+amplitude_over_D weight ratio, linear SD, bias, SD, RMSE 0.1056782 0.7238743 0.0140086 0.7052425 0.7052053
+z=0.5: constant 2.764675081e-12, M=2 interval [5.210349191e-13, 1.241977113e-11], equal-angle weight ratio 2.902580275e+11
+z=7.7: constant 3.898090533e-09, M=2 interval [9.743524993e-10, 1.55937232e-08], equal-angle weight ratio 256491079.5
+Radio (1 vs 0.5) / CMB (1100 vs 7.7) contrast factor 7.443356016e-12
+Absolute radio contrast for a 0.28 deg CMB difference: 2.084139685e-12 deg
+All weighting and transfer checks passed.

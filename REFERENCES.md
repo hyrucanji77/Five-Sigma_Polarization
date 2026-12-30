@@ -1,6 +1,6 @@
 # Annotated source index
 
-The numbers follow the 46 references in version 3.2. Links lead to publication records, preprints or research manuscripts. The full text of reference [41] accompanies the article PDF. Other source documents are available subject to the terms of the respective publishers.
+The numbers follow the 46 references in version 3.3. Download the article and open the attachments panel of a compatible PDF reader for the six embedded manuscripts. Other documents are available through the linked records and publishers.
 
 [Return to the computation guide](README.md) · [CSV index](reference_index.csv)
 
@@ -32,7 +32,7 @@ Public framing, 0:00–0:25, 2:34–3:33 and 4:13–5:29. No numerical input.
 
 G. Choi and W. Lin and L. Visinelli and T. T. Yanagida. Physical Review D, 104, L101302, 2021.
 
-An explicit model with a scalar gravitational and electromagnetic role.
+An explicit model with a scalar gravitational and electromagnetic role. Section 9.7 distinguishes the scalar potential from the direct stress of the two-form and the metric-independent interaction.
 
 ### 6. [Axion dark matter detection with CMB polarization](https://doi.org/10.1103/PhysRevD.100.015040)
 
@@ -50,7 +50,7 @@ Different emission eras and model-dependent CMB signals. Equations (7)–(9) and
 
 H. Arellano-Peña. Preprints.org, Version 2, 11 August 2026.
 
-Sections 2.1–3.1, equations (5)–(16). A1–A4, source and typed law. Section 8.2 and equations (30)–(31) give the universal scale rule and the distinct gravitational coefficient.
+Sections 2.1–3.1, equations (5)–(16). A1–A4, source and typed law. Section 8.2 and equations (30)–(31) give the universal scale rule and the distinct gravitational coefficient. Section 6.1, equation (23), defines the induced spatial metric used in the scale comparison.
 
 ### 9. [The Extrinsic Constitutive Law in TCGS-SEQUENTION: A Systematic Framework for Investigating the Relationship Between Counterspace Structure and Observable Dynamics](https://www.researchgate.net/publication/399208377_The_Extrinsic_Constitutive_Law_in_TCGS-SEQUENTION_A_Systematic_Framework_for_Investigating_the_Relationship_Between_Counterspace_Structure_and_Observable_Dynamics)
 
@@ -62,7 +62,7 @@ Section 8.4, Research Program 3. Polarization and the massless field. Sections 8
 
 H. Arellano-Peña. Research manuscript, Version 3.3.1, 18 December 2026.
 
-Section 3, equation (3.7), and Section 12.3. Equality of records and recoverability.
+Section 3, equation (3.7), and Section 12.3. Equality of records and recoverability. Equations (4.2) and (8.1) motivate the optical history used for the comparison in Section 12.3. Equality of the two scales is an additional condition.
 
 ### 11. [One Recoil Does Not Identify Dark Matter: Source Non-Identifiability, Cross-Channel Closure, and the LUX–ZEPLIN High-Energy Event under TCGS–SEQUENTION](https://philpapers.org/rec/AREORD)
 
@@ -74,13 +74,13 @@ Methodological comparison with cross-channel attribution.
 
 H. Arellano-Peña. Research manuscript, Version 10.16, 11 December 2026.
 
-Sections 3–5, equations (14)–(19), (23) and (60)–(62). Decomposition, norm, stress and Hessian. The trace statement follows equation (23).
+Sections 3–5, equations (14)–(19), (23) and (60)–(62). Decomposition, norm, stress and Hessian. The trace statement follows equation (23). Equation (16) gives the phase dependence relevant to the reciprocal weight.
 
 ### 13. [Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION Application](https://philpapers.org/rec/ARECDS)
 
 H. Arellano-Peña. Research manuscript, Version 10.16, 11 December 2026.
 
-Sections 12.5–12.7, equations (115), (121)–(124) and (129). Reciprocal two-form and pullbacks. Proposition 9.1 and equations (81)–(83) supply the boundary functional and traction. Equation (119) gives the weighted discrete field equation. Corollary 14.4 treats the scalar response to redshift. Section 12.6, Proposition 12.1 and equation (121) specify the boundary geometry, affine matrix and test potential. See pp. 30–31 for the signs of the surface current and normal traction and pp. 41–42 for the field equation and the exact-form example. The prescribed-boundary minimization is derived in Appendix C of the present article.
+Sections 12.5–12.7, equations (115), (121)–(124) and (129). Reciprocal two-form and pullbacks. Proposition 9.1 and equations (81)–(83) supply the boundary functional and traction. Equation (119) gives the weighted discrete field equation. Corollary 14.4 treats the scalar response to redshift. Section 12.6, Proposition 12.1 and equation (121) specify the boundary geometry, affine matrix and test potential. See pp. 30–31 for the signs of the surface current and normal traction and pp. 41–42 for the field equation and the exact-form example. The prescribed-boundary minimization is derived in Appendix C of the present article. Embedded file `13_methods.pdf`.
 
 ### 14. [Standard Crosses (+) and tracks (=): using jet-powered radio sources to constrain Cosmic Birefringence](https://arxiv.org/abs/2612.11407)
 
@@ -158,7 +158,7 @@ Joint WMAP and Planck estimate.
 
 K. V. Mardia and P. E. Jupp. Wiley, Chichester, 2000.
 
-Circular moments, axial angles and von Mises distributions.
+Circular moments, axial angles and von Mises distributions. The minimum-variance calculation for paired products in Section 10.5 is derived in this article.
 
 ### 27. [Differential Polarization Calibration: A Consistency Test for Cosmic Birefringence](https://doi.org/10.3847/2041-8213/aea401)
 
@@ -188,7 +188,7 @@ Section 3, Proposition 1. Conditions of Cartographic Exclusion.
 
 H. Arellano-Peña. Research manuscript, 26 August 2026.
 
-Section 4.1 and Principle 10.1. Parity and source attribution. Criteria 4.2 and 9.1 and Section 14.2 distinguish normalization and the derivative of a physical readout. See pp. 11, 19–20 and 26. Equations (34)–(37) concern the registered derivative and its sensitivity norm.
+Section 4.1 and Principle 10.1. Parity and source attribution. Criteria 4.2 and 9.1 and Section 14.2 distinguish normalization and the derivative of a physical readout. See pp. 11, 19–20 and 26. Equations (34)–(37) concern the registered derivative and its sensitivity norm. Embedded file `31_forces.pdf`.
 
 ### 32. [Geometric optics in the presence of axionlike particles in curved spacetime](https://doi.org/10.1103/PhysRevD.103.L081306)
 
@@ -248,25 +248,25 @@ Anisotropic rotation and cross-correlation methodology.
 
 H. Arellano-Peña. Research manuscript, 27 December 2026.
 
-Proposition 14 and Sections 9.2 and 10.4. Joint assignment of physical outputs, redshift comparison, and the information missing from endpoint transitivity. The complete manuscript is attached to the article PDF as 41_clockphase.pdf.
+Proposition 14 and Sections 9.2 and 10.4. Joint assignment of physical outputs, redshift comparison, and the information missing from endpoint transitivity. The full manuscript is attached to the article PDF. Section 12.3 of this article spells out the extra clock and optical condition required to infer the geometric scale ratio. Embedded file `41_clockphase.pdf`.
 
 ### 42. [Gravitational Constitution and Gauge Representation in TCGS–SEQUENTION: Constitutive Response, Geometric Completion, and Quantum Counterterms](https://www.researchgate.net/publication/417341051_Gravitational_Constitution_and_Gauge_Representation_in_TCGS-SEQUENTION_Constitutive_Response_Geometric_Completion_and_Quantum_Counterterms)
 
 H. Arellano-Peña. Research manuscript, 1 November 2026.
 
-Sections 2.3 and 4.1, Proposition 4.1 and equation (13). Constitutive normalization, gauge symmetry, and the distinction between a constant and a varying coefficient in a quadratic action. See pp. 4–5 and 7–8 for the selector and the constant-coefficient condition.
+Sections 2.3 and 4.1, Proposition 4.1 and equation (13). Constitutive normalization, gauge symmetry, and the distinction between a constant and a varying coefficient in a quadratic action. See pp. 4–5 and 7–8 for the selector and the constant-coefficient condition. Embedded file `42_gauge.pdf`.
 
 ### 43. [The Metamathematical Extrinsic Constitutive Law: Origin–MIND, Ontological Closure, and Gravity as a Privileged Shadow Expression in TCGS–SEQUENTION](https://www.researchgate.net/publication/412891315_The_Metamathematical_Extrinsic_Constitutive_Law_Origin-MIND_Ontological_Closure_and_Gravity_as_a_Privileged_Shadow_Expression_in_TCGS-SEQUENTION)
 
 H. Arellano-Peña. Research manuscript, 19 August 2026.
 
-Corollary 5.5 and Section 5.4. The scope of a physical domain reduction and the distinction from the ontic law. See pp. 12–13, especially equations (18)–(20). Differentiability of the physical reduction is an additional hypothesis.
+Corollary 5.5 and Section 5.4. The scope of a physical domain reduction and the distinction from the ontic law. See pp. 12–13, especially equations (18)–(20). Differentiability of the physical reduction is an additional hypothesis. Embedded file `43_ontic.pdf`.
 
 ### 44. [From Singular Origin to Gauge Stabilizer: Conditions for the Physical Anchoring of Standard-Model Symmetry in TCGS-SEQUENTION](https://www.researchgate.net/publication/411010581_From_Singular_Origin_to_Gauge_Stabilizer_Conditions_for_the_Physical_Anchoring_of_Standard-Model_Symmetry_in_TCGS-SEQUENTION)
 
 H. Arellano-Peña. Research manuscript, 30 July 2026.
 
-Section 14.4, equation (14.11). Connection, kinetic form and coupling assignment. The reciprocal source cannot automatically be identified with an electromagnetic field. See p. 26 for the required gauge and coupling assignments.
+Section 14.4, equation (14.11). Connection, kinetic form and coupling assignment. The reciprocal source cannot automatically be identified with an electromagnetic field. See p. 26 for the required gauge and coupling assignments. Embedded file `44_stabilizer.pdf`.
 
 ### 45. [Cosmic birefringence tomography and calibration independence with reionization signals in the CMB](https://doi.org/10.1093/mnras/stac3146)
 

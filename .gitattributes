@@ -1,0 +1,4 @@
+# Keep the exact CSV and script bytes used for the integrity manifest.
+supplement/** -text
+reference_index.csv -text
+*.md text eol=lf

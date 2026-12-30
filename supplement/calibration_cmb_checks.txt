@@ -1,0 +1,15 @@
+POSSUM tau=0.00  Z=5.016901  D=0.572458  LR=2.173968
+POSSUM tau=0.30  Z=4.950699  D=0.437040  LR=1.563013
+POSSUM tau=1.00  Z=4.876970  D=0.191327  LR=1.087983
+SPICE_RACS_equal tau=0.00  Z=4.467985  D=-2.053241  LR=0.160952
+SPICE_RACS_weighted tau=0.00  Z=4.766598  D=-1.100972  LR=0.638990
+POSSUM tau=1.00  95% Fieller set [-6.165330, 10.304285]
+Planck 90+220 minus 150+220 = -0.458 deg, local |Z| = 2.602273
+Without 220 GHz, central difference = -0.462 deg
+Illustrative two-plane reionization/recombination angle ratio 3.89809053256e-09
+Unwrapped contrast divided by true recombination angle 0.999999996102
+Forecast S/N for errors 0.05, 0.06, 0.03, 0.02 deg: 5.60000, 4.66667, 9.33333, 14.00000
+Periodic exact potentials: zero face periods, homogeneous magnetic part vanishes
+Two-screen EB covariance and common offset cancellation passed
+Stress, normal traction and chiral energy bound passed for 288 cases
+All radio, two-epoch and stress checks passed.

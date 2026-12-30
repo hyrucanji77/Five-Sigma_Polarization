@@ -1,0 +1,19 @@
+Constitutive closure checks (synthetic fixtures and angle conversion)
+F_star = 1.25, default absolute and relative tolerance 2e-11
+Two-form Hodge stars in orthonormal and sheared charts
+  Euclidean square +I, Lorentzian square -I, both traces zero
+  xi input -0.625, trace secant -0.625, mixed derivative -0.625
+Boundary relation, sign, energy and squared bound verified on 133 cases
+  Parallel and antiparallel saturation, zero and perpendicular controls passed
+Torus cosh(r) profile, dF = d(star F) = 0 and integrated helicity checked
+  [H(log 2)-H(0)]/Vol(T^3) = -0.5625
+  Normalized midpoint contrast = 0.4 (2/5)
+Torus exp(r) profile, dF = d(star F) = 0 and integrated helicity checked
+  [H(log 2)-H(0)]/Vol(T^3) = -3
+  Normalized midpoint contrast = 0.333333333333 (1/3)
+Conformal two-form star and q = 1/(chi a^4) verified
+  [1-(1+0.5)^4]/[1-(1+1100)^4] = 13/4702180046080 = 2.76467508104832e-12
+  Three-bin determinant 0, with common shift 0, with final-bin drift 671/2048
+Monotone registration controls agree at endpoints and differ at the midpoint
+Conditional trace difference 0.05866 +/- 0.01185
+All constitutive checks passed.

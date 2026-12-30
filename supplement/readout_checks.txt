@@ -1,0 +1,17 @@
+Local response checks (synthetic data only)
+Physical derivative blocks: ranks 6 and 4 verified
+  Distinct rank-4 extensions differ in trace by 5
+  Nonzero response on a zero-field direction correctly rejected
+Single-probe projection: 27 fixtures and an off-plane control
+  Synthetic admittance 1.75, synthetic slope -0.625
+  L^T L is unchanged by sign reversal, mixed Gram matrix changes sign
+Six signed axial directions, two transverse polarizations each
+  36 x 36 wave-constraint matrix: rank 34, kernel span{I, J}
+  Positive, negative and zero star coefficients all satisfy the inclusion
+Stationary elimination: all nonzero metric/identity shifts have inertia (3,3,0)
+  Both definite signs, insufficient rank and full-rank wrong inertia checked
+  An indefinite six-direction witness realizes each of four target shifts
+Isotropic elimination: 512 wave and speed checks plus 10 equality cases
+0.28 deg: endpoint contrast 0.0097738438, exact lower bound 0.4874981%
+Anisotropic rank-one example leaves the selected sightline unchanged
+All local response checks passed.

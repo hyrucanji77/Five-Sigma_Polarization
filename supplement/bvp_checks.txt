@@ -1,0 +1,19 @@
+Reciprocal boundary-value checks at chi=1 unless specified, tolerance 2e-11
+unit: domain and boundary b2=0; gauge-fixed radial rank 7
+  Radial Hessian eigenvalues 0.000000000 4.000000000 4.000000000 4.000000000 4.000000000 5.333333333 5.333333333 5.333333333
+  Euclidean volume 0.6666666667, integrated energy 1.6666666667
+  All six basis problems and the published potential recover the imposed curvatures
+  Normalized Hessian I, K_r=star_E, trace zero, ||K_r^2+I||_F=4.8989794856
+unit: boundary values and gradients agree on all 16 sampled facets
+  Conformal coordinate energy density unchanged, F_star^2 P at center 4 and 1/4
+affine: domain and boundary b2=0; gauge-fixed radial rank 7
+  Radial Hessian eigenvalues 0.000000000 3.455678440 3.794788653 4.214133799 4.809052669 5.061492138 5.614382917 6.102657444
+  Euclidean volume 0.6292800000, integrated energy 1.5732000000
+  All six basis problems and the published potential recover the imposed curvatures
+  Normalized Hessian I, K_r=star_E, trace zero, ||K_r^2+I||_F=4.8989794856
+affine: boundary values and gradients agree on all 16 sampled facets
+  Conformal coordinate energy density unchanged, F_star^2 P at center 4 and 1/4
+curl cosh: g0=0, gL=0.75, recovered f(0)=1.000000000, f(L)=1.250000000
+curl exp: g0=-1, gL=2, recovered f(0)=1.000000000, f(L)=2.000000000
+curl variable: g0=-0.5, gL=2, recovered f(0)=1.000000000, f(L)=1.414213562
+All reciprocal boundary-value checks passed.

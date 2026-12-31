@@ -1,0 +1,8 @@
+Layer generator, exact ramp responses and low-mode expansions passed.
+Four-layer action elimination, transfer matrix, jumps and constant n passed.
+Signed step preparation, with scalar changes, passed.
+First-band ratio and high-mode controls passed.
+s=1, q ell = pi/2
+source derivative / q           1.17759600612040685e-24
+matched optical derivative / q  3.8025029325042657e-24
+source / matched optical        0.309689703603952659

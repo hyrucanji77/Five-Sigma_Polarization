@@ -1,0 +1,5 @@
+s 1 clamped, carrier correction, total 2.47081030757444352e-20 7.91428583752204674e-14 7.91428830833235431e-14
+s 10 clamped, carrier correction, total 2.26518536395353471e-20 1.20274230765644625e-14 1.20274457284181021e-14
+Local ratio 0.151971286107372612
+Common calibration ratio 0.151860188091907049
+Both twenty-variable Hessians positive. Block elimination and all force residuals passed.

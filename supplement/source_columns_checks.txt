@@ -1,0 +1,8 @@
+Both radial gauges and the six work columns agree.
+z_p and signed work derivative: -6.573522588604e-13 -3.411627062455e-24
+Largest absolute field and excitation derivatives: 1.895840867564e-14 4.641013629751e-14
+32 internal faces: F and F_p match. H and H_p each have stacked jump rank 6.
+Closure polynomials of degrees 53 and 85 have gcd proportional to z det(P).
+Cross-block discriminant at zero: 1.550909428090e-43
+Inadmissible raw optical projection and derivative: -7.599351688203e-11 -1.026541255321e-20
+192 rotations. Held matrix derivative per diagonal entry: -6.022586004818e-24

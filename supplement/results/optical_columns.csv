@@ -1,0 +1,25 @@
+law,matrix,column,01,02,03,23,31,12
+metric,X,1,0,0,0,sqrt(2),0,0
+metric,X,2,0,0,0,0,sqrt(2),0
+metric,X,3,0,0,0,0,0,sqrt(2)
+metric,X,4,sqrt(2),0,0,0,0,0
+metric,X,5,0,sqrt(2),0,0,0,0
+metric,X,6,0,0,sqrt(2),0,0,0
+metric,Z_over_Y,1,sqrt(2),0,0,0,0,0
+metric,Z_over_Y,2,0,sqrt(2),0,0,0,0
+metric,Z_over_Y,3,0,0,sqrt(2),0,0,0
+metric,Z_over_Y,4,0,0,0,-sqrt(2),0,0
+metric,Z_over_Y,5,0,0,0,0,-sqrt(2),0
+metric,Z_over_Y,6,0,0,0,0,0,-sqrt(2)
+unit_control,X,1,1,0,0,pi/4 + 1,0,0
+unit_control,X,2,0,1,0,0,pi/4 + 1,0
+unit_control,X,3,0,0,1,0,0,pi/4 + 1
+unit_control,X,4,cos(sqrt(2)*pi/4) + sqrt(2)*sin(sqrt(2)*pi/4),0,0,-sqrt(2)*sin(sqrt(2)*pi/4)/2 + cos(sqrt(2)*pi/4),0,0
+unit_control,X,5,0,cos(sqrt(2)*pi/4) + sqrt(2)*sin(sqrt(2)*pi/4),0,0,-sqrt(2)*sin(sqrt(2)*pi/4)/2 + cos(sqrt(2)*pi/4),0
+unit_control,X,6,0,0,cos(sqrt(2)*pi/4) + sqrt(2)*sin(sqrt(2)*pi/4),0,0,-sqrt(2)*sin(sqrt(2)*pi/4)/2 + cos(sqrt(2)*pi/4)
+unit_control,Z_over_Y,1,1 + pi/2,0,0,-1 + pi*(pi/4 + 1)/4,0,0
+unit_control,Z_over_Y,2,0,1 + pi/2,0,0,-1 + pi*(pi/4 + 1)/4,0
+unit_control,Z_over_Y,3,0,0,1 + pi/2,0,0,-1 + pi*(pi/4 + 1)/4
+unit_control,Z_over_Y,4,-sqrt(2)*sin(sqrt(2)*pi/4)/2 + cos(sqrt(2)*pi/4) + pi*(cos(sqrt(2)*pi/4) + sqrt(2)*sin(sqrt(2)*pi/4))/4,0,0,-sqrt(2)*sin(sqrt(2)*pi/4) - cos(sqrt(2)*pi/4) + pi*(-sqrt(2)*sin(sqrt(2)*pi/4)/2 + cos(sqrt(2)*pi/4))/4,0,0
+unit_control,Z_over_Y,5,0,-sqrt(2)*sin(sqrt(2)*pi/4)/2 + cos(sqrt(2)*pi/4) + pi*(cos(sqrt(2)*pi/4) + sqrt(2)*sin(sqrt(2)*pi/4))/4,0,0,-sqrt(2)*sin(sqrt(2)*pi/4) - cos(sqrt(2)*pi/4) + pi*(-sqrt(2)*sin(sqrt(2)*pi/4)/2 + cos(sqrt(2)*pi/4))/4,0
+unit_control,Z_over_Y,6,0,0,-sqrt(2)*sin(sqrt(2)*pi/4)/2 + cos(sqrt(2)*pi/4) + pi*(cos(sqrt(2)*pi/4) + sqrt(2)*sin(sqrt(2)*pi/4))/4,0,0,-sqrt(2)*sin(sqrt(2)*pi/4) - cos(sqrt(2)*pi/4) + pi*(-sqrt(2)*sin(sqrt(2)*pi/4)/2 + cos(sqrt(2)*pi/4))/4

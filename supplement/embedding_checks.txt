@@ -1,0 +1,9 @@
+Graph pullback, unit normal, second form, Gauss and magnetic Hodge: exact
+Translated graph, shifted norm and passive pullback control: exact
+Cubic current, two normal derivatives and exact projected bulk jet: exact
+Explicit analytic series through cubic order for arbitrary tilt: exact
+Constrained potential, equilibrium derivative and fifth-order current: exact
+Local Hamiltonian bracket, sign, full matching and counterexample: exact
+Six-component Hessian, both propagation directions and inverse metric ratio: exact
+20 exact synthetic rows, including equal-slope and unequal-transfer controls.
+No physical slope, measured rotation or cosmological profile supplied.

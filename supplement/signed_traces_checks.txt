@@ -1,0 +1,10 @@
+Signed projections, metric sectors, one plane and two planes: exact
+Fixed c_r=1, h_r=-1, k_r=0, test xi_2=-1/2
+Fixed c_r=1, h_r=-1, k_r=2, test xi_2=1/2
+Bordered formula, change of variables, row covariance and deficit: exact
+Half-sum at x=1: scalar coefficient and conditional contrast sensitivity: 43930919/35590620 1908167289/521176214793260
+Regular mesh signed level: -x**5*(x**2 - 9*x - 48)/(16*(x + 4)*(11*x**2 + 144*x + 288)*(15*x**3 + 172*x**2 + 576*x + 576))
+At unit contrast, signed level and derivative: 7/5931770 636055763/140743581331600
+Reflection, stationary work, envelope derivative and 192 rotations: exact
+Periodic cell convolution, orders 1 through 5: [0, 0, 0, 0, -58/1755]
+All checks passed. No physical optical coupling or fitted angle used.

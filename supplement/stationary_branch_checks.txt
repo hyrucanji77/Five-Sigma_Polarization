@@ -1,0 +1,9 @@
+Stress trace, square, shear, duality signs, flux pairing and divergence control passed.
+A twofold weight variation needs normalized shear at least sqrt(2/27).
+Stable local cell check passed. The constant-weight interval has zero susceptibility.
+Angular and paired normal flux identities verified for both signs.
+Matched scalar, full angular and quartic-only stiffness tests passed.
+The ratio checks q. Both stiffnesses give w=rho0/4, q=-rho0/2.
+j=1, y=1, k=1, R=1/2, scalar ratio=1, full angular ratio=2
+j=2, y=1, k=4, R=1/5, scalar ratio=1, full angular ratio=5
+Checked 8 exact control rows. The source tests do not measure xi.

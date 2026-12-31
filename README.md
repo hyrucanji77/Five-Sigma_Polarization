@@ -1,62 +1,152 @@
 # What Does a Five-Sigma Polarization Rotation Identify?
 
-**Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION**  
-Henry Arellano-Peña · Article and computational supplement · Version 3.3 · 29 December 2026
+*Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION*
 
-**[Read the article (PDF, 55 pages)](TCGS_Cosmic_Birefringence_v3_3.pdf)** · [Download the PDF](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_v3_3.pdf)
+**Henry Arellano-Peña · Version 3.24 · 30 December 2026**
 
-The PDF contains the six manuscripts cited as [13], [31] and [41]–[44], along with the complete verification package. Download the file and use a PDF reader with an attachments panel to open them.
+[Download the paper · PDF, 229 pages](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_v3_24.pdf) · [Download all 48 checks · ZIP](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_Verification_v3_24.zip) · [SHA-256 checksums](SHA256SUMS)
 
-[Exact computational snapshot](https://github.com/hyrucanji77/Five-Sigma_Polarization/tree/411590512d7a9e4e1133b34e87348464c683ff6f) · [Verification ZIP](TCGS_Cosmic_Birefringence_Verification_v3_3.zip) · [Article and ZIP checksums](SHA256SUMS)
+## What the measurement establishes
 
-The joint angle and the radio contribution answer different questions. Under the baseline calibration assumptions, the common angle is 0.2801° ± 0.0566°. A separate comparison of equal angles against zero mean radio rotation gives a maximized likelihood ratio of 1.563. It falls to 1.088 when the trial radio offset width is 1°.
+The joint ACT–Planck and POSSUM estimate is **0.2801° ± 0.0566°** for a 0.30° uncertainty in the radio offset. Radio galaxies carry only 1.51% of the statistical weight. The maximized likelihood favors equal rotation over zero radio rotation by just **1.563 to 1**.
 
-Version 3.3 compares a within-field radio redshift difference with the CMB angle difference between recombination and reionization. For a specified profile with one common amplitude, the joint test eliminates the unknown optical coupling and permits a separate common angle offset for each survey. Differential calibration and the relation between source geometry and redshift still require independent checks.
+The electromagnetic coupling ξ remains undetermined. The reductions examined here leave the Extrinsic Constitutive Law (ECL) unexhausted. Under the stated profile and clock assumptions, **normalizing** the recombination angle to 0.28° gives a rotation of only 2.86 × 10⁻¹² degrees at redshift one. An absolute radio rotation comparable to the CMB angle would reject that assignment.
 
-[Reading guide](Review_notes.md) · [Verification programs](supplement/) · [Numerical tables](supplement/results/) · [Integrity manifest](supplement/SHA256SUMS) · [Annotated references](REFERENCES.md) · [Reference data](reference_index.csv)
+## Reading the paper
 
-## Reproduce the results
+The [article and technical supplement](TCGS_Cosmic_Birefringence_v3_24.pdf) form one manuscript. Section 5 compares the radio likelihoods. Corollary 9.2B identifies the conditions under which a local material response yields zero rotation. Section 12 gives the joint radio and CMB test. Proposition X.3A examines the strained cells. The numerical slopes in Appendix X depend on the chosen field spaces.
 
-Download and extract the repository ZIP or clone it. Run the following commands in the root directory with Python 3.12. The reference environment used Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0. These are POSIX shell commands.
+- [Reading guide](Review_notes.md) and [equation and page map for version 3.24](equation_map.csv)
+- [All 54 references](REFERENCES.md), [source index with evidence](reference_index.csv) and [bibliographic records](references.bib)
+- [Original 47 verification programs](supplement/) and [recorded numerical tables](supplement/results/)
+- [Verification program 48](revision_324/verify_revision_324.py), [reference output](revision_324/verification_324.txt) and [radio profile](revision_324/profile_radio.csv)
+
+To open the 14 embedded manuscripts, download the PDF and use a reader with an attachments panel. The PDF preserves the original 47 programs and their historical version 3.23 ZIP. Use the [version 3.24 verification archive](TCGS_Cosmic_Birefringence_Verification_v3_24.zip) for all 48 programs and the current page map. The repository also provides the files individually. The first six programs remain available at their [version 3.3 commit](https://github.com/hyrucanji77/Five-Sigma_Polarization/tree/411590512d7a9e4e1133b34e87348464c683ff6f).
+
+## Checking the downloads
+
+From the repository root, run `sha256sum -c SHA256SUMS` to check the PDF and ZIP. Each computational directory also has its own checksum manifest. On macOS use `shasum -a 256 -c SHA256SUMS`. Check the files before running the programs in a working copy. Floating-point rounding can change the final digits of regenerated CSV files across platforms.
+
+## Running the checks
+
+Use a clean Python environment. The reference run used Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 and SymPy 1.14.0. From the repository root or the extracted verification archive, run the following commands.
 
 ```sh
-python3 -m venv .venv
-. .venv/bin/activate
 cd supplement
 sha256sum -c SHA256SUMS
 python -m pip install -r requirements.txt
 python verify_birefringence.py
-python verify_calibration_cmb.py
 python verify_constitutive_closure.py
+python verify_calibration_cmb.py
 python verify_readout.py
 python verify_reciprocal_bvp.py
 python verify_weights_and_scale.py
+python verify_six_variations.py
+python verify_backreaction.py
+python verify_mixed_functional.py
+python verify_traction.py
+python verify_embedding.py
+python verify_potential.py
+python verify_weight.py
+python verify_spectra.py
+python verify_compliance.py
+python verify_signed_variation.py
+python verify_signed_traces.py
+python verify_contrast_registration.py
+python verify_stationary_branch.py
+python verify_six_optical.py
+python verify_binary_closure.py
+python verify_phase_onset.py
+python verify_phase_response.py
+python verify_weight_registration.py
+python verify_source_columns.py
+python verify_jet_transfer.py
+python verify_optical_tangents.py
+python verify_optical_area.py
+python verify_carrier_flux.py
+python verify_work_transfer.py
+python verify_interface_shape.py
+python verify_end_work.py
+python verify_sheet_relaxation.py
+python verify_reciprocal_ends.py
+python verify_cell_end_response.py
+python verify_forward_readout.py
+python verify_source_endpoints.py
+python verify_endpoint_frames.py
+python verify_bubble_fields.py
+python verify_volume_quadrature.py
+python verify_endpoint_fields.py
+python verify_multiphase_cell.py
+python verify_carrier_modes.py
+python verify_affine_joint.py
+python verify_affine_volumes.py
+python verify_joint_twenty.py
+python verify_strength_projection.py
+sha256sum -c SHA256SUMS
+cd ../revision_324
+sha256sum -c SHA256SUMS
+python verify_revision_324.py
 sha256sum -c SHA256SUMS
 ```
 
-On macOS, use `shasum -a 256 -c SHA256SUMS` for both hash checks. Run Python with assertions enabled. Check integrity before running the scripts because the first two and the sixth program regenerate the ten CSVs. The second hash check compares the regenerated tables with the reference bytes. Minor floating-point differences are possible on other platforms.
+<details>
+<summary>Match each program to its recorded output</summary>
 
-## Which program checks each result?
-
-| Program | Tests | Recorded output |
+| Program | Reference console output | Checks |
 | --- | --- | --- |
-| [verify_birefringence.py](supplement/verify_birefringence.py) | Gaussian combinations and ratio intervals, angular harmonics, synthetic trials and carrier restrictions | [Main checks](supplement/verified_output.txt) |
-| [verify_calibration_cmb.py](supplement/verify_calibration_cmb.py) | Radio sensitivity, both Jackson estimates, ACT split, CMB forecast, torus periods, covariance and stress | [Calibration and CMB](supplement/calibration_cmb_checks.txt) |
-| [verify_constitutive_closure.py](supplement/verify_constitutive_closure.py) | Response normalization, traces, boundary signs, source profiles and the three-bin test | [Constitutive checks](supplement/constitutive_checks.txt) |
-| [verify_readout.py](supplement/verify_readout.py) | Paired field and excitation derivatives, transverse waves, stationary elimination and the speed bound | [Response checks](supplement/readout_checks.txt) |
-| [verify_reciprocal_bvp.py](supplement/verify_reciprocal_bvp.py) | The two V10.16 meshes, conformal ambiguity and prescribed-current solutions | [Boundary checks](supplement/bvp_checks.txt) |
-| [verify_weights_and_scale.py](supplement/verify_weights_and_scale.py) | Field weights, 312-field simulations, redshift transfer, endpoint bounds and the joint radio–CMB test | [Weighting and scale checks](supplement/weights_and_scale_checks.txt) |
+| verify_birefringence.py | verified_output.txt | Summary likelihoods, angular harmonics, paired simulations, rank and orientation tests |
+| verify_constitutive_closure.py | constitutive_checks.txt | Trace extraction, normalization, normal-current sign, exact profiles and three-bin cancellation |
+| verify_calibration_cmb.py | calibration_cmb_checks.txt | Two SPICE-RACS estimates, radio sensitivity, Fieller interval, ACT split, two-epoch covariance, separate 5.6, 3.1 and 2.8 forecast scenarios, torus periods and stress |
+| verify_readout.py | readout_checks.txt | Paired ECL derivatives, restricted rank, local wave constraints, signed response, stationary elimination, isotropic speed bounds and anisotropic control |
+| verify_reciprocal_bvp.py | bvp_checks.txt | Two meshes, six curvature probes, conformal ambiguity and the circulation solutions |
+| verify_weights_and_scale.py | weights_and_scale_checks.txt | Paired field weights, 312-field simulations, frequency transfer, endpoint bounds and radio–CMB test |
+| verify_six_variations.py | six_variation_checks.txt | Field derivative reconstruction, two-leaf transfer, rank and circulation tests, integrability and source reaction |
+| verify_backreaction.py | backreaction_checks.txt | Stationary force, fixed displacement, cell closure, flux constraint, crossed waves, ball solution and two exact mesh assemblies |
+| verify_mixed_functional.py | mixed_functional_checks.txt | Mixed derivative, variable weight, Maxwell solutions, six-component recovery, energy closure and signed projections |
+| verify_traction.py | traction_checks.txt | Reciprocal stress, traction, four field preparations, quadratic response space, metric strain and homogeneous flux |
+| verify_embedding.py | embedding_checks.txt | Helicoidal embedding, projected carrier current, local bulk solution, generator bracket and directional light speeds |
+| verify_potential.py | potential_checks.txt | Constrained energy, analytic weights, gradients, archived phase diagnostic and two four-ball meshes |
+| verify_weight.py | weight_checks.txt | Profile inversion, decay-rate ratios, finite loaded walls and exact ranks of the two mesh problems |
+| verify_spectra.py | spectra_checks.txt | Coupled equilibrium, stability, degeneration of the gradient term, finite-slab inversion and tangential loading |
+| verify_compliance.py | compliance_checks.txt | Constrained inverse, dual fields, slab loads, spherical and affine shape calculations, directional rank and work contrast |
+| verify_signed_variation.py | signed_variation_checks.txt | Moving pullbacks, matched currents, constraint work, angular rank, signed tilt and the optical trace |
+| verify_signed_traces.py | signed_traces_checks.txt | Signed projections, constraint variations, exact regular-mesh elimination, proper rotations and the periodic continuum calculation |
+| verify_contrast_registration.py | contrast_registration_checks.txt | Differential contrast, electromagnetic registration, phase solve and regular mesh bounds |
+| verify_stationary_branch.py | stationary_branch_checks.txt | Duality, spatial stress, shear bound, plateau stiffnesses and matched quartic |
+| verify_six_optical.py | six_optical_checks.txt | Full field and excitation columns, current residuals, initial derivatives and varying admittance |
+| verify_binary_closure.py | binary_closure_checks.txt | Exact closure test for 222 classes, work fractions and scalar-weight bounds |
+| verify_phase_onset.py | phase_onset_checks.txt | Tenth-order expansion, exact seven-coordinate checks and the small-phase limit of the nonlinear control |
+| verify_phase_response.py | phase_response_checks.txt | Cell means and work fractions, constrained central derivative, convexity and sharp held rotation ceiling |
+| verify_weight_registration.py | weight_registration_checks.txt | Projected equilibrium, fixed-energy derivatives, registered six-column solutions and per-cell comparison |
+| verify_source_columns.py | source_columns_checks.txt | Full reciprocal fields and excitations in 16 cells, interface jumps, closure for every central phase and the 192 rotations |
+| verify_jet_transfer.py | jet_transfer_checks.txt | Exact ranks for affine source probes, including the speed-dependent two-closure test |
+| verify_optical_tangents.py | optical_tangents_checks.txt | Six optical field and excitation derivatives, curl equations, endpoint readings and spatial reconstruction |
+| verify_optical_area.py | optical_area_checks.txt | Reconstruction of the cone, admittance and signed change using only optical field histories |
+| verify_carrier_flux.py | carrier_flux_checks.txt | Spatial fluxes, work reexpression and the two sets of six column derivatives |
+| verify_work_transfer.py | work_transfer_checks.txt | Anisotropic flux conversion, stationary third derivatives, fixed-sign relaxation and the three-constraint example |
+| verify_interface_shape.py | interface_shape_checks.txt | Moving source interface, two-layer Dirichlet solution, optical signatures, magnetic derivative and specimen slopes |
+| verify_end_work.py | end_work_checks.txt | Separate end contributions, opposite curl, quarter-period recovery and the single-frequency and high-mode inversions |
+| verify_sheet_relaxation.py | sheet_relaxation_checks.txt | Shared material sheet, field and shape elimination, response signs and constrained normal motion |
+| verify_reciprocal_ends.py | reciprocal_ends_checks.txt | Effective slab, jump transmission, propagation kernels and quarter-period comparison |
+| verify_cell_end_response.py | cell_end_response_checks.txt | Linear preparation, 192 orientations, signed radial equations, nonlinear two-layer check and singular tilt |
+| verify_forward_readout.py | forward_readout_checks.txt | Initial-data measurement of the two-end contrast and a field transfer test at and away from resonance |
+| verify_source_endpoints.py | source_endpoints_checks.txt | Two independent reciprocal columns, signed projections and the relative transfer trace |
+| verify_endpoint_frames.py | endpoint_frames_checks.txt | Magnetic pullback, sampling motion and rotations of the field frame |
+| verify_bubble_fields.py | bubble_fields_checks.txt | Exact simplex integrals, residual ranks, source and optical interior variations |
+| verify_volume_quadrature.py | volume_quadrature_checks.txt | Independent volume quadrature with simultaneous stationary solves |
+| verify_endpoint_fields.py | endpoint_fields_checks.txt | Field and excitation columns, magnetic preparation, reflected profiles and the continuum test |
+| verify_multiphase_cell.py | multiphase_cell_checks.txt | Seventeen phase coordinates, equilibrium and two derivatives on a fixed carrier |
+| verify_carrier_modes.py | carrier_modes_checks.txt | Two active sheets, common central averages and distinct incident fields |
+| verify_affine_joint.py | affine_joint_checks.txt | Exact joint phase and strain derivatives at three field levels |
+| verify_affine_volumes.py | affine_volumes_checks.txt | Volume integration, perturbed domains and independent simultaneous field solves |
+| verify_joint_twenty.py | joint_twenty_checks.txt | All seventeen phase coordinates and three strains in one stationary problem |
+| verify_strength_projection.py | strength_projection_checks.txt | Constrained third derivative and finite contrasts over five strengths |
+| verify_revision_324.py | verification_324.txt | Conditional radio profile, strength ratios and Proposition X.3A |
 
-## Scope of the calculations
-
-- The observational inputs are published summaries. The programs require no CMB maps, survey catalogues or external data services. The [2,000 paired trials](supplement/results/simulation.csv) use synthetic data with seed 20261229.
-- The [312-field benchmark](supplement/results/field_weight_summary.csv) uses [2,000 synthetic trials](supplement/results/field_weight_trials.csv) with seed 20261230. The simulated standard deviation falls from 1.103° with equal field weights to 0.739° with counts and 0.705° with the known population moments. The [endpoint bounds](supplement/results/scale_sensitivity.csv) assume the shared scale assignment of Section 12.3.
-- For the specified nonzero homogeneous pairing, the two-epoch ratio is about 3.8981 × 10⁻⁹. For a true recombination angle of 0.28°, the expected signal-to-noise ratio is 5.6 at the 0.05° benchmark with signal and instrumental noise only. With residual foregrounds, the conservative 0.09° uncertainty gives **3.1**. In a separate forecast excluding ℓ < 6 without residual foregrounds, a representative 0.10° uncertainty gives **2.8**, depending on delensing. These cases use the uncertainties in [Sherwin and Namikawa, Sections 3–4 and Figures 1–2](https://doi.org/10.1093/mnras/stac3146) separately. The exact homogeneous torus case gives zero rotation at both epochs, making the ratio undefined.
-- Appendix E derives a conditional local speed bound for isotropic stationary elimination. The numerical program checks 512 examples, ten equality cases and a direction-dependent counterexample. The 0.487498% endpoint bound assumes the stated mechanism supplies the entire 0.28° rotation. The calculation makes no measurement of a speed change.
-- No optical coupling is fitted to the rotational signal. The source problem uses specified geometry and boundary data. Reference [13] supplies the sign convention and the geometric test input.
+</details>
 
 ## Attribution
 
-Cite Henry Arellano-Peña, *What Does a Five-Sigma Polarization Rotation Identify? Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION*, version 3.3 (2026), together with the Git commit used for reproduction.
+Cite Henry Arellano-Peña, *What Does a Five-Sigma Polarization Rotation Identify? Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION*, version 3.24 (2026), together with the commit used for reproduction.
 
-© 2026 Henry Arellano-Peña. The article and original computational supplement are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each cited work retains its own terms.
+© 2026 Henry Arellano-Peña. The article and original computational supplement are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party materials retain their respective terms.

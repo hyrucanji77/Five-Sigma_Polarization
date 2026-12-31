@@ -1,0 +1,11 @@
+First derivatives: exact contraction identities, rank 8/24, residual control passed
+Rejected five singular, degenerate or incompatible inputs
+Homogeneous slab: (input, p0, p1, det T, tr EB, delta tr K, output, rank)
+  (0, 4, 2, 1, 0, 0, 0, 0)
+  (1, 4, 2, 1, -6, -12, 1, 3)
+Varying weight and admittance controls passed
+Curl controls: source rank 6, absolute determinant 5832
+Polynomial orders 0 to 3: leading coefficients verified on all three eigenspaces
+Mixed force: six directional derivatives recover the symbolic input slope
+Same-field graph: projected symmetry rank 3, nonlinear extra term verified
+All checks passed. The controls do not assign a physical nonzero coupling.

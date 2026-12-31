@@ -1,0 +1,18 @@
+Local ramp: invariant, divergence, curl and periodic mean identities passed.
+normal 0 mixed derivative -7.0765442862918e-8 rank of frozen radial residual 5
+normal 1 mixed derivative -7.0765442862918e-8 rank of frozen radial residual 5
+normal 2 mixed derivative 1.4226517827160e-7 rank of frozen radial residual 5
+normal 3 mixed derivative -6.0678266058653e-10 rank of frozen radial residual 5
+192 rotations, both radial gauges and all weak rows passed.
+free A, C, M_z 0.5667082776135506 0.5662356408857635 3.187747129377602e-11
+constrained A, C, M_z 0.5663678976600438 0.5663678976600438 0
+relative raw speed, admittance 0.999582911232502 0.566471909956510
+quarter diagnostic 6.142153040343513
+s, z_p, kappa, signed mixed end difference per q
+0+ -6.573522588604132e-13 3.699164494022382e-23 2.354961258134768e-23
+1 -6.519354298861137e-13 3.668681992225465e-23 2.335555494779620e-23
+Independent finite two-layer optical solve at s=1, unit step derivative per q: 3.6686819922254646e-23
+10 -6.069239058701948e-13 3.415385484581030e-23 2.174301929741517e-23
+100 -3.590353948656275e-13 2.020425071766977e-23 1.286242549274047e-23
+Signed derivative double pole: nonzero cofactor, wedge and phase contractions.
+Tilt: single simple singularity on [0,1] in 442441379/500000000 884882759/1000000000 with nonzero bordered determinant for input 01.

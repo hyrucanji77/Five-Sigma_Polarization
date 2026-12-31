@@ -1,0 +1,6 @@
+Quadrature and simultaneous stationary solve passed for optical/source levels 0 0
+Quadrature and simultaneous stationary solve passed for optical/source levels 1 0
+Quadrature and simultaneous stationary solve passed for optical/source levels 1 1
+Quadrature and simultaneous stationary solve passed for optical/source levels 2 0
+Quadrature and simultaneous stationary solve passed for optical/source levels 2 2
+All five signs and magnitudes independently reproduced within relative tolerance 1e-5.

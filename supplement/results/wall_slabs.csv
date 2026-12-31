@@ -1,0 +1,3 @@
+law_j,eta,half_width,minimizer_phase,pressure_gap,centre_slope,end_slope,mean_chi_over_chi0,plateau_shift_scaled,conditional_xi2_scaled
+1,0.01,2,0.9903325465,0.0056099002,1.0031230313,0.1510773257,0.4930798654,-1,-4
+2,0.01,2,0.9824806166,0.0060470416,1.0033387573,0.1599190423,0.3278627196,-2,-16

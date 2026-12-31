@@ -1,0 +1,11 @@
+Constrained susceptibility, work, conserved transfer, shear and relaxed cones: exact
+Affine nodal weight and interior redistribution on both meshes: exact
+Stationary nonlinear phase control in two radial gauges. A, signed derivative, stiffness: 27741015234702083/48971545556843520 353/68016035495616 829/210
+Phase derivative and held optical slope in this control: -12355/18795097808621888 -196259175/32587193415418470638038279562044
+Original mask at x=1. A, A1, A2, Theta1: 43930919/35590620 93909450868523/422230743994800 -480411135602597429/26089329794854529125 636055763/140743581331600
+Stiffness times contrast slope, stiffness times optical slope, reciprocal slope derivative: -636055763/281487162663200 -1213700800936536507/146704413949701239779010032000 1350713771830766325952464064/1213700800936536507
+Squared signed/scalar response ratio for identical independent copies: 3641102402809609521/8818984962427535239032201529
+All 65536 masks, 222 classes, 47 signed classes, 26688 signed patterns.
+Sharp unrestricted binary ratio bound: 1456/278211 Top representative: (0, 1, 2, 5, 14)
+Strict threshold above 349.513 certified. Test pair (512,1): 13398677753348560554896/2703973291117662244147745 0.28391213422493883
+All checks passed. Prescribed controls only. No ECL parameter was fitted.

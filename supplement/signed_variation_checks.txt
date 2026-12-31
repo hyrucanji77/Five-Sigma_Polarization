@@ -1,0 +1,13 @@
+Three harmonic fields, exact flux obstruction and graph rank 17/18 verified
+Ten signed mixed controls recover the imposed tilt. Optical match is conditional.
+Moving constraints, prestress and matched-current sixth coefficients 1/8, 2 verified
+Angular test rank 18/21. Missing quadratics are the three cross components.
+Six signed optical projections, metric control: 0
+Six signed optical projections, constraint control: -1
+Joint reaction control: constraint sign -1, same source work, signed xi2 1/2
+Joint reaction control: constraint sign 1, same source work, signed xi2 -1/2
+axis: measured scaled sixth coefficient 0.125000, limiting value 0.125000
+tilt: measured scaled sixth coefficient 0.170139, limiting value 0.170139
+eq121_unit: measured scaled sixth coefficient 0.045000, limiting value 0.045000
+dual: measured scaled sixth coefficient 0.000000, limiting value 0.000000
+32 independent stationary solves on the affine mesh. No sky rotation used.

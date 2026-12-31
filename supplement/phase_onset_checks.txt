@@ -1,0 +1,5 @@
+Symbolic coefficient verified. Determinant factor = -540
+Seven-coordinate solve for (1+phi^2)/2 at phi=1, orders 0 to 9 zero.
+Coefficient of order 10 = -29/91125000
+18 further direct tests passed, including reflections and degeneracies.
+Scaled phase control, coefficient of order 11 in central derivative = 1/104976000000

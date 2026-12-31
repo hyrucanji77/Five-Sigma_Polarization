@@ -1,0 +1,11 @@
+Affine weight degeneracy: exact
+Quadratic-wave curl -12 and normalized signed moment -2: exact
+Fourth derivative with nonzero lifts and three exchanges: exact
+Mixed projection normalization -72 and trace cancellation: exact
+Maxwell equations, field rank and signed trace projector: 12 frames
+Ranks 3, 5, 6, 6 and independent weak ball reconstruction: exact
+Mesh inversions: 48 exact recoveries, all triples and all source directions
+Projected time-coordinate work: 128/225 and 0.5379841302827
+Rotational closure PDE, stress correction, scalar minimum and full square: exact
+Single crossed-wave test versus dual average: factor two verified
+No sky angle, fitted coupling or counterspace field data used.

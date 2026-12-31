@@ -1,0 +1,9 @@
+Translated interface, prescribed current, mixed contrast: exact
+Independent stationary two-layer solve with nonzero sheet current: error < 1e-77
+Timelike mixed signature (-,+,+), spatial action, magnetic derivative,
+second flux obstruction and equal-energy comparison: exact
+s       B_p (spatial)       kappa_o (spatial)      B_p (equal work)
+0+ 3.411627062454742e-24 6.022586004818105e-24 0
+1 3.383513976856700e-24 5.972957639004523e-24 0
+10 3.149906300933814e-24 5.560567218282821e-24 0
+100 1.863376679691005e-24 3.289441110464386e-24 0

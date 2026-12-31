@@ -1,0 +1,6 @@
+Four spatial blocks: 32 restrictions, leaving four scalars.
+For a quadratic spatial symbol the degree-one equations kill the uniform response.
+Six source columns, transferred optical work and all derivative matrices passed.
+Signed slopes in held units for equal work and two alternative work laws: 0, 1, -1.
+s = 0 direct divergence coefficient = 6.02258600482e-24 normalized d_R coefficient at second derivative = -5.00407201014e-26
+s = 1 direct divergence coefficient = 5.97295763900e-24 normalized d_R coefficient at second derivative = -4.92194094796e-26

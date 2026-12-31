@@ -1,0 +1,6 @@
+Coupled sheet and trace solve: center and off-center exact
+Center response independent of nonzero current magnitude
+Equal diagonal entries, nonzero mixing: -25/24
+Moving constraint and shape Hessian: exact projected derivative
+Matched full correction: first derivative vanishes
+Equal diagonal entries in rank two: difference derivative -5/6

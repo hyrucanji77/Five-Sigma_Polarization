@@ -1,0 +1,5 @@
+Endpoint kernels for signed, log-admittance and speed variations: 1, -cos(2t), 0.
+Both Maxwell equations and the two matrix reconstructions passed. det X0 = -8.
+s = 1, shift multiple = 0 signed slope = -5.972957639004523e-24
+s = 1, shift multiple = 1 signed slope = 0
+s = 1, shift multiple = 2 signed slope = 5.972957639004523e-24

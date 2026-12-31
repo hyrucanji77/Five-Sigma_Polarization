@@ -1,0 +1,6 @@
+Raw binary response: 65536 assignments in 222 classes, 26688 in 47 signed classes.
+All 47 exact common-root tests exclude nonzero signed response under optical closure.
+Degrees of residual polynomials [(4, 5), (5, 4), (6, 12), (7, 21), (8, 5)]
+Four selected cells at ratio 2: raw trace/6 = -151583/30030563563 closure would require 168/174892153
+Regular multilevel reduction passed. Contrast 2 gives 0.017037104 degrees. Required ratio 3.454013330.
+Paired six-column work derivative per unit material contrast = 1908167289/521176214793260

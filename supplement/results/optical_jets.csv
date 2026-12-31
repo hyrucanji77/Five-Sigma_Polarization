@@ -1,0 +1,4 @@
+law,bpp_plus,bpp_minus,bppp_plus,bppp_minus,L,M,sum_bpp
+metric,-1,-1,-1,1,0,0,-2
+unit_control,0,-2,0,2,1,1,-2
+reciprocal,1,1,1,-1,0,0,2

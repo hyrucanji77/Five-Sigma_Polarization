@@ -1,0 +1,12 @@
+Full-rank field and positive planar inversion: exact
+Both wall equations, translation invariance, and weight reconstruction: exact
+Quadratic control: T(0)=-1/2, N(0)=-1, chi(0)=1/2, chi'(1)=1
+Relative gradient at centre -1/2, plateau limit -1/4. Matched control -1/4 throughout.
+Rate ratio, coupled scalar determinant, algebraic elimination and slope recovery: exact
+Slab j=1: gap 0.005609900, centre slope 1.003123031, mean weight 0.493079865
+Slab j=2: gap 0.006047042, centre slope 1.003338757, mean weight 0.327862720
+regular fixture interior and complete work ranks 6 7
+regular six interior and complete work ranks 10 11
+affine fixture interior and complete work ranks 7 11
+affine six interior and complete work ranks 10 11
+All tests passed. No physical phase-response data or fitted coupling used.

@@ -1,0 +1,10 @@
+Archived prototype: original hash and constants verified without running it
+2-D diagnostic: well curvature 1000/21, V slope 2500/147, interior curvature 0
+At both pure phases the diagnostic weight and its phase derivative vanish
+Well control 1: V'' chi0^2/L = 1/8, conditional xi2 L/chi0 = -4
+Well control 2: V'' chi0^2/L = 1/32, conditional xi2 L/chi0 = -16
+Series pair: second/third derivatives 4, 24. Required third derivative -12
+Radial gradient obstruction, compensation by normal curvature and two-field test: exact
+regular: trace 4 = 4.0000000000, unit pinned ratio 0.0098360656
+affine: trace 117569160563/27843280200 = 4.2225326800, unit pinned ratio 0.0093257498
+12 exact mesh controls. No calibrated physical curvature is supplied.

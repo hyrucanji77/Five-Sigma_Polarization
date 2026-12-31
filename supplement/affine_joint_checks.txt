@@ -1,0 +1,33 @@
+Level 0
+All leading minors of V and A are positive.
+s times kappa in the large strength limit 1.313961412813080105e-13
+Global absolute upper bound 2.000974151599574820e-13
+s 0 free surface without area cost 1.982237056987672520e-13 clamped 3.699164494022382024e-23
+s 1 free surface without area cost 7.907434930869330094e-14 clamped 3.668681992225464629e-23
+Free/clamped factor 2155388487.643920658
+s 10 free surface without area cost 1.232618354746629747e-14 clamped 3.415385484581029989e-23
+s 100 free surface without area cost 1.305359873305645131e-15 clamped 2.020425071766977243e-23
+Numerator signs with rising surface cost at s=1 1 1 1 1
+Positive coefficient count 10
+Positive coefficient count 14
+Positive coefficient count 28
+Positive coefficient count 25
+Level 1
+All leading minors of V and A are positive.
+s times kappa in the large strength limit -1.538179435817598349e-13
+Global absolute upper bound 4.214129682882968918e-12
+s 0 free surface without area cost -3.107002022546403405e-12 clamped 5.317002025646728513e-17
+s 1 free surface without area cost -4.127976980897360679e-13 clamped 5.273430288369454225e-17
+s 10 free surface without area cost -2.946981916513827757e-14 clamped 4.911212879674866673e-17
+s 100 free surface without area cost -1.782592906354411130e-15 clamped 2.911431046121534497e-17
+Numerator signs with rising surface cost at s=1 -1 -1 -1 1
+Level 1 zero at s=1 lies in (3116.58249,3116.58250).
+Level 2
+All leading minors of V and A are positive.
+s times kappa in the large strength limit -1.180414881091643193e-11
+Global absolute upper bound 1.635321317007801835e-9
+s 0 free surface without area cost -1.152209477417658141e-9 clamped -6.029518251107683424e-16
+s 1 free surface without area cost -1.264421038631287260e-10 clamped -5.980146562170926141e-16
+s 10 free surface without area cost -6.392699449908818902e-12 clamped -5.569688503754200747e-16
+s 100 free surface without area cost -1.952620236236672123e-13 clamped -3.302771911898753653e-16
+Numerator signs with rising surface cost at s=1 -1 -1 -1 -1

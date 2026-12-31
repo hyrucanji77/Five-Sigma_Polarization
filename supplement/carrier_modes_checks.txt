@@ -1,0 +1,12 @@
+d 0.28160740761703766
+kc 1.1521192008103676
+kd 3.3700274150548695
+rho 1.1583223612644211
+dc/dt at positive control 1.0422440387684266
+Reference end Hessian, rows at the left, columns at the right
+-0.030758971353012863 0.28494458402725755
+0.1376332194387736 -0.030758971353012863
+Control 1 signed derivative 0.37822681942019919
+Control 0 signed derivative 0.0
+Control -1 signed derivative -0.37822681942019919
+Flux jumps, both tractions, central strength and pairing, both end columns and all three derivatives passed.

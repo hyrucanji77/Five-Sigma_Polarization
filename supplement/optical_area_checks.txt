@@ -1,0 +1,6 @@
+Varying cone, admittance and signed derivative recovered exactly.
+Independent changes of basis and the third-axis Maxwell test passed.
+Signed difference at t=1: 0.475106465816068
+Shift 0 at t=1/2, area integral rounded to 12 decimals: 0.5
+Shift 1 at t=1/2, area integral rounded to 12 decimals: 0.0
+Shift 2 at t=1/2, area integral rounded to 12 decimals: -0.5

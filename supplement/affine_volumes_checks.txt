@@ -1,0 +1,4 @@
+Level 0 volume integration and full interior solve passed.
+Level 1 volume integration and full interior solve passed.
+Level 2 volume integration and full interior solve passed.
+All 24 signed slopes including the weak limits reproduced to relative tolerance 1e-4.

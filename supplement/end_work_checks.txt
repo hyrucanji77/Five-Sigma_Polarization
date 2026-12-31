@@ -1,0 +1,9 @@
+Reciprocal mixed Hessian, fixed current and separate end terms passed.
+Quarter-period calibration from the exact finite optical solve passed.
+Cubic profile with varying L,C: direct momentum solve and signed kernel agree to 1e-38.
+Cubic-profile unit-slope estimates at harmonics 6m+1:
+m = 1   estimate = 0.6242551289
+m = 10   estimate = 0.9589705645
+m = 100   estimate = 0.9958681369
+m = 1000   estimate = 0.9995865343
+Single-frequency terminal scan: arbitrary normalized cubic, zero-end limit and slope passed.

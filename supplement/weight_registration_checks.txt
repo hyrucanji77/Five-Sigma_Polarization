@@ -1,0 +1,9 @@
+Projected solve, signed work and fixed-energy derivatives passed.
+R=2 bounds on total variation and normalized slope: 0.00584922449624 4.27667840092e-6
+All six closed columns, common calibration, cone and derivatives passed.
+Direct, shifted and reflected slopes in units of the held slope: 1, 0, -1.
+s = 0 direct slope = -6.0225860048181e-24
+s = 1 direct slope = -5.9729576390045e-24
+s = 10 direct slope = -5.5605672182828e-24
+s = 100 direct slope = -3.2894411104644e-24
+Per-cell comparison: 64 exact rows passed.

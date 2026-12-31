@@ -1,0 +1,4 @@
+Both pullbacks with nonuniform tilt and shear: exact
+Magnetic derivative and normal projection: exact for both signs
+Two independent launches per sign: common sampling motion cancels
+Rotations theta_1 and theta_0 add -2*(theta_1-theta_0)

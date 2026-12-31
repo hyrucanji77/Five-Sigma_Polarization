@@ -1,0 +1,5 @@
+Fixed duality sign: rank 3. Squared singular values 4, 4, 16/3. Unit cost 40/3.
+Direct lift: full signed contractions +2 and -2. Complex characteristic test passed.
+Initial rank recovery and two-derivative inversion passed. One-field contraction passed.
+Optical six-column check: det(X_metric)=-8 at pi/4. Signed slopes 0 (metric), 1 (input control).
+Held circle control: both one-forms and all four rows of six columns agree within 1e-9 at nine marks.

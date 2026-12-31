@@ -1,0 +1,10 @@
+Bordered third derivative: all 36 entries match explicit elimination.
+Signed trace of the normalized test derivative 7/6
+Repeated eigenvalue and null-space control passed.
+Level 0 near sum of absolute weights 9082.473421244
+Level 0 spread sum of absolute weights 1.281749803648
+Level 1 near sum of absolute weights 9143.047935852
+Level 1 spread sum of absolute weights 1.281931680496
+Level 2 near sum of absolute weights 9150.945124806
+Level 2 spread sum of absolute weights 1.281955797325
+All six rational projections annihilate the computed material contribution and preserve a unit constant.

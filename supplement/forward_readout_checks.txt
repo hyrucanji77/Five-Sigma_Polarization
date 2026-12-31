@@ -1,0 +1,4 @@
+Quarter period, two independent even variations and shared gain: exact
+Two launches, x/pi = 0.14286 recovered slope 0.7142857142857143 error < 1e-42
+Two launches, x/pi = 0.5 recovered slope 0.7142857142857143 error < 1e-42
+Two launches, x/pi = 1.0 recovered slope 0.7142857142857143 error < 1e-42

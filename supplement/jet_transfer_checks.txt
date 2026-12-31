@@ -1,0 +1,6 @@
+Q diagonal [1, 1, 1, 1, 1, 1]
+Nine-test minor = -16    rank = 34
+Five-test minor = -64*(t + 1)**2*(t**2 - t + 2)    rank = 36 for every t > 0
+Q diagonal [1, 2, 3, 4, 5, 6]
+Nine-test minor = -6469632    rank = 34
+Five-test minor = -262144*(979*t**4 + 1894*t**3 - 4169*t**2 - 5040*t + 12960)    rank = 36 for every t > 0

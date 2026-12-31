@@ -1,0 +1,9 @@
+Seven lifts, moving star, dual pairs, nonzero mixed block: exact
+Energy cancellation, fixed-displacement force and canonical ratios: exact
+Single-cell nonzero trace, failed closure and isotropic closure: exact
+Dimensionless synthetic equilibrium only: slope -1/6, log-speed slope -2/3
+Homogeneous transfer identity and obstruction limits -4, -6: exact
+Crossed Maxwell waves, four-ball, stress and integrated inverse: exact
+unit mesh: rank 7, constant load 0, unit work 0.711111111111
+affine mesh: rank 7, constant load 0, unit work 0.633948894937
+All identities passed. No empirical or fitted coupling is used.

@@ -1,0 +1,9 @@
+Prototype hash and constants confirmed without executing its update
+Bare 2-D controls, not matched decay data: 33.671751485 2.645751311 3.162277660
+Characteristic roots, singular limit, cubic tail, compliance, modal fractions: exact
+Single orientation 1: phase slope -0.50000000, weight derivative 1.00000000
+Control 1: slow -0.46759707 fast -0.03240293, total -0.50000000
+Single orientation 2: phase slope -1.00000000, weight derivative 2.00000000
+Control 2: slow -1.87038828 fast -0.12961172, total -2.00000000
+18 equilibrium spectra and 54 independent transfer-matrix reconstructions passed.
+No calibrated physical weight derivative, mass block or measured spectrum supplied.

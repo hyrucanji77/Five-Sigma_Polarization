@@ -1,0 +1,7 @@
+Stress square, commutator, oriented current and rotated fixture: exact
+Independent load identity and quadratic kernel rank 19 of 21: exact
+Reciprocal metric, quartic energy, transverse ratio, constrained minimum: exact
+Corrected conserved flux, admittance, affine obstruction and field derivative: exact
+32 boundary work checks across 2 meshes, 4 synthetic energies, 4 fields: exact
+Contrasts (fixed, scalar, scalar with shear, angular): 0, 0, -1, +1
+No independent constitutive response or measured sky angle used.

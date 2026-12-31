@@ -1,0 +1,8 @@
+Exact finite ramp, both field columns and signs, two projections passed.
+Independent four-layer potential/flux solve, sum and difference: -1 -142051/28800
+Relative trace after independent end changes: 14376064819/943718400 lower bound 9.69928969170
+s=1, q ell=pi/2
+Source off-diagonal sum 5.97295763900452e-24
+Inapplicable optical difference, ramp 2.19570576363500e-23
+Inapplicable optical difference, midpoint step 1.49872167617264e-23
+Relative traces: reciprocal 23.1839065510430 optical -2

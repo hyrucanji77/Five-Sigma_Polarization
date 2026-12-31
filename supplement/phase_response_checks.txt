@@ -1,0 +1,5 @@
+All real loads: q+ and q- second derivatives exceed 13/200.
+Limiting central magnitude, held angle supremum in degrees: 7.9114779052480e-11 4.1530303309889e-20
+Weak signed phase, optical slope, normalized hardening: -6.573522588604e-13 -6.022586004818e-24 0.008308842756476
+Direct six-channel relaxation and all 16 log derivatives verified at s=0,1,10,100.
+Finite interior signed pair at s=1 passed in both signs. Positive p = 0.5112980796144

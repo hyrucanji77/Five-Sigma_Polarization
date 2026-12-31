@@ -1,0 +1,3 @@
+prescribed_slope,p0,p1,det_T,trace_EB,trace_change_K,recovered_slope,rank_T_minus_I
+0,4,2,1,0,0,0,0
+1,4,2,1,-6,-12,1,3

@@ -1,0 +1,7 @@
+Constrained inverse, dual separation, moving constraint and probe bounds: exact
+Five pinned slabs confirmed by direct boundary solves
+Six directional strains span dimension five. Orthogonal triad Gram eigenvalues 1, 1, 0
+Round boundary: quadrupole variance 1/12 and constrained area curvature 5/12
+16 faces, 9 independent strain directions, 40 nonlinear stationary solves
+Scaled work contrasts: round -4/15, regular affine shape -7/6
+Constant weight and fixed geometry give zero. No physical active coefficient is fitted.

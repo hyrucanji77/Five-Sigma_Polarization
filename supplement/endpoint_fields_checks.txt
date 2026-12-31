@@ -1,0 +1,9 @@
+Null polarization, exact box norm and dual residual passed, including quadrature for n = 2, 4, 12.
+Both magnetic kernels agree for positive densities of masses 1 and 5/4.
+Both launches, both signs, excitation, resonance, auxiliary phase errors and reflected preparations passed.
+Levels 0 0 signed slope from both field projections 3.6686819922254646295e-23 ratio 10/1 0.9309570826304348
+Levels 1 0 signed slope from both field projections 2.5377260074921882509e-19 ratio 10/1 0.9309570826304348
+Levels 1 1 signed slope from both field projections 5.2734302883694542247e-17 ratio 10/1 0.9313127530113638
+Levels 2 0 signed slope from both field projections -5.6269734741215331717e-18 ratio 10/1 0.9309570826304348
+Levels 2 2 signed slope from both field projections -5.9801465621709261412e-16 ratio 10/1 0.9313632108929919
+Verified 40 terminal field and excitation columns at x = pi/2.

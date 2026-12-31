@@ -1,4 +1,8 @@
-# Keep the exact CSV and script bytes used for the integrity manifest.
-supplement/** -text
-reference_index.csv -text
+# Preserve the archived bytes and line endings on all platforms.
 *.md text eol=lf
+supplement/** -text
+revision_324/** -text
+*.csv -text
+references.bib -text
+*.pdf binary
+*.zip binary

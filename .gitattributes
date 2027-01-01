@@ -1,8 +1,10 @@
 # Preserve the archived bytes and line endings on all platforms.
 *.md text eol=lf
 supplement/** -text
-revision_324/** -text
+revision_*/** -text
 *.csv -text
 references.bib -text
 *.pdf binary
 *.zip binary
+program_checksums.sha256 -text
+SHA256SUMS -text

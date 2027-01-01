@@ -1,8 +1,8 @@
-# References for version 3.24
+# References for version 3.45
 
 *What Does a Five-Sigma Polarization Rotation Identify?* · Henry Arellano-Peña
 
-The numbering follows the [paper](TCGS_Cosmic_Birefringence_v3_24.pdf). Download it and open the attachments panel to read the 14 embedded manuscripts. The [source index](reference_index.csv) gives the sections and equations used from each work.
+The numbering follows the [paper](TCGS_Cosmic_Birefringence_v3_45.pdf). Download it and open the attachments panel to read the 14 embedded manuscripts. The [source index](reference_index.csv) gives the sections and equations used from each work.
 
 **[1]** A. I. Lonappan and B. Keating and K. Arnold. [Polarization Calibration Tensions in Cosmic Birefringence Measurements Using the CMB](<https://arxiv.org/abs/2612.13768v1>). Preprint, 2026.
 
@@ -111,3 +111,5 @@ The numbering follows the [paper](TCGS_Cosmic_Birefringence_v3_24.pdf). Download
 **[53]** H. Arellano-Peña. [reciprocal_foam_2d_prototype.py](<supplement/source/reciprocal_foam_2d_prototype.py>). Source code accompanying reference [13], V10.16, 2026.
 
 **[54]** H. Arellano. *Source–Shadow Geometry of TCGS–SEQUENTION: Gravito-Capillary Foams, a Retrocausal Non-Local Foliation, and a Disciplined Cartographic Program for Cluster Offsets, Cosmic Anisotropy, and Biological Invariants*. Research manuscript, v3.0 Integrated, Closure-Audited Edition, June, 2026. Embedded as `54_integrated_foam.pdf`.
+
+**[55]** H. Arellano-Peña. *Ambient Representability Is Not Force Unification: A Mathematical and Physical Audit of a Universal Hopf-Bundle Theory*. Research manuscript in TCGS–SEQUENTION, Papers and Preprints, volume 1, pp. 874–936, 13 August 2026. See Section 51 on p. 910.

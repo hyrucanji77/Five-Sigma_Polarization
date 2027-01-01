@@ -1,0 +1,19 @@
+24 quasistatic sign pairs passed for both source constraints.
+Even stress, coherent interface jump and unreacted-face controls passed.
+40 finite-frequency pairs passed the Riccati identity and bounds.
+30 reciprocal quadrature controls passed, including zero response.
+Endpoint derivative checks passed for eight polynomial degrees and three curved profiles.
+54 bidirectional power controls passed (45 signed, 6 coincident, 3 flat).
+60 finite-frequency Riccati intervals contain their trial slopes.
+60 weak ramp controls recovered slope, both sheets and frequency scale.
+Six electric-node pairs passed with and without exterior sheets.
+36 fixed-intensity curvature controls passed, including nonlinear continuations.
+16 nonlinear standing-wave intensity reconstructions passed.
+16 opposite-polarization clock and slope recoveries passed.
+Nonlinear cubic profile with input xi=0.35, n=1
+u_minus and u_plus 3.44373370 2.85279632
+Integrated values 9.44868819 10.13540426
+Uncorrected half gap 0.29546869
+Cubic source jets passed exact coupled Taylor, parity and clock-scale checks.
+Fixed intensity-frequency product and six nonlinear value matches passed.
+27 weak source-only Volterra reconstructions passed with unknown clock and gains.

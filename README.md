@@ -2,9 +2,9 @@
 
 *Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION*
 
-**Henry Arellano-Peña · Version 3.24 · 30 December 2026**
+**Henry Arellano-Peña · Version 3.45 · 1 January 2027**
 
-[Download the paper · PDF, 229 pages](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_v3_24.pdf) · [Download all 48 checks · ZIP](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_Verification_v3_24.zip) · [SHA-256 checksums](SHA256SUMS)
+[Download the article, 154 pages](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_v3_45.pdf) · [Technical supplement, 289 pages](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_Technical_Supplement_v3_45.pdf) · [All 69 verification programs and results](https://github.com/hyrucanji77/Five-Sigma_Polarization/raw/refs/heads/main/TCGS_Cosmic_Birefringence_Verification_v3_45.zip) · [SHA-256 checksums](SHA256SUMS)
 
 ## What the measurement establishes
 
@@ -14,80 +14,51 @@ The electromagnetic coupling ξ remains undetermined. The reductions examined he
 
 ## Reading the paper
 
-The [article and technical supplement](TCGS_Cosmic_Birefringence_v3_24.pdf) form one manuscript. Section 5 compares the radio likelihoods. Corollary 9.2B identifies the conditions under which a local material response yields zero rotation. Section 12 gives the joint radio and CMB test. Proposition X.3A examines the strained cells. The numerical slopes in Appendix X depend on the chosen field spaces.
+The article and its embedded technical supplement form one manuscript. Download the article and open its attachments panel in a PDF reader to access the supplement, 14 source manuscripts and the computation files. The separate supplement linked above is identical to the embedded copy.
 
-- [Reading guide](Review_notes.md) and [equation and page map for version 3.24](equation_map.csv)
-- [All 54 references](REFERENCES.md), [source index with evidence](reference_index.csv) and [bibliographic records](references.bib)
-- [Original 47 verification programs](supplement/) and [recorded numerical tables](supplement/results/)
-- [Verification program 48](revision_324/verify_revision_324.py), [reference output](revision_324/verification_324.txt) and [radio profile](revision_324/profile_radio.csv)
+| Question | Where to look |
+| --- | --- |
+| What does the joint significance establish? | Section 5 compares the radio likelihoods. Section 12 gives the joint radio and CMB test. |
+| What can the source data determine? | Theorem 8.8 on p. 26 identifies the allowed leading direct term and explains the remaining freedom in its coefficient. See also Proposition Y.1 and Theorem AF.4 in the attachment. |
+| How could a measurement determine the sign? | Section AG.4 on pp. S138–S140 gives the transmitted phase test for a calibrated ramp with a known phase branch, then the two-power method. |
+| When does the model require zero rotation? | Theorem 9.2A and Corollary 9.2B describe the stationary material branch. Section JS.111 compares shear and trace tests under illumination. JS.60 checks the fixed-intercept prescription. |
 
-To open the 14 embedded manuscripts, download the PDF and use a reader with an attachments panel. The PDF preserves the original 47 programs and their historical version 3.23 ZIP. Use the [version 3.24 verification archive](TCGS_Cosmic_Birefringence_Verification_v3_24.zip) for all 48 programs and the current page map. The repository also provides the files individually. The first six programs remain available at their [version 3.3 commit](https://github.com/hyrucanji77/Five-Sigma_Polarization/tree/411590512d7a9e4e1133b34e87348464c683ff6f).
+- [Reading guide](Review_notes.md) and [map of 1,065 numbered equations](equation_map.csv). The final three columns give the v3.45 equation number, page and document. Pages prefixed with S belong to the supplement.
+- [All 55 references](REFERENCES.md), [source index](reference_index.csv) and [bibliographic records](references.bib).
+- [Programs 1–47](supplement/), [numerical tables](supplement/results/), [program 48](revision_324/) and the subsequent revision directories through [program 69](revision_345/verify_phase_and_shear.py). The [complete manifest](program_checksums.sha256) lists all 69 paths and hashes. The separate [prototype](supplement/source/reciprocal_foam_2d_prototype.py) is reference 53.
+- [Version 3.24](https://github.com/hyrucanji77/Five-Sigma_Polarization/tree/v3.24) and the [six original programs](https://github.com/hyrucanji77/Five-Sigma_Polarization/tree/411590512d7a9e4e1133b34e87348464c683ff6f) remain available for historical comparisons.
 
 ## Checking the downloads
 
-From the repository root, run `sha256sum -c SHA256SUMS` to check the PDF and ZIP. Each computational directory also has its own checksum manifest. On macOS use `shasum -a 256 -c SHA256SUMS`. Check the files before running the programs in a working copy. Floating-point rounding can change the final digits of regenerated CSV files across platforms.
+The [historical archive](Verification_history_v3_23_to_v3_44.tar.xz) preserves the 21 earlier verification ZIPs byte for byte. The GitHub PDF uses compressed copies of references 8, 12, 13, 33, 49, 52 and 54. The technical supplement and all 69 verification programs are byte-identical to the full project copies. The public ZIP reproduces the version 3.44 availability statement as plain text extracted from the published pages. Page 56 of the article gives the resulting ZIP checksum. No Overleaf project or LaTeX manuscript source is included.
+
+Run the following commands from the repository root before regenerating any results. The first command checks both PDFs and the current and historical archives. The second also works from the extracted verification ZIP. On macOS use `shasum -a 256` in place of `sha256sum`.
+
+~~~sh
+sha256sum -c SHA256SUMS
+sha256sum -c program_checksums.sha256
+~~~
 
 ## Running the checks
 
-Use a clean Python environment. The reference run used Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 and SymPy 1.14.0. From the repository root or the extracted verification archive, run the following commands.
+Use a working copy and a clean Python environment. The reference run used Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 and SymPy 1.14.0. Programs can regenerate CSVs in their own directories. The final digits can vary across platforms. The following commands work in a POSIX shell from the repository root or the extracted archive.
 
-```sh
-cd supplement
-sha256sum -c SHA256SUMS
-python -m pip install -r requirements.txt
-python verify_birefringence.py
-python verify_constitutive_closure.py
-python verify_calibration_cmb.py
-python verify_readout.py
-python verify_reciprocal_bvp.py
-python verify_weights_and_scale.py
-python verify_six_variations.py
-python verify_backreaction.py
-python verify_mixed_functional.py
-python verify_traction.py
-python verify_embedding.py
-python verify_potential.py
-python verify_weight.py
-python verify_spectra.py
-python verify_compliance.py
-python verify_signed_variation.py
-python verify_signed_traces.py
-python verify_contrast_registration.py
-python verify_stationary_branch.py
-python verify_six_optical.py
-python verify_binary_closure.py
-python verify_phase_onset.py
-python verify_phase_response.py
-python verify_weight_registration.py
-python verify_source_columns.py
-python verify_jet_transfer.py
-python verify_optical_tangents.py
-python verify_optical_area.py
-python verify_carrier_flux.py
-python verify_work_transfer.py
-python verify_interface_shape.py
-python verify_end_work.py
-python verify_sheet_relaxation.py
-python verify_reciprocal_ends.py
-python verify_cell_end_response.py
-python verify_forward_readout.py
-python verify_source_endpoints.py
-python verify_endpoint_frames.py
-python verify_bubble_fields.py
-python verify_volume_quadrature.py
-python verify_endpoint_fields.py
-python verify_multiphase_cell.py
-python verify_carrier_modes.py
-python verify_affine_joint.py
-python verify_affine_volumes.py
-python verify_joint_twenty.py
-python verify_strength_projection.py
-sha256sum -c SHA256SUMS
-cd ../revision_324
-sha256sum -c SHA256SUMS
-python verify_revision_324.py
-sha256sum -c SHA256SUMS
-```
+~~~sh
+set -e
+python -m pip install -r supplement/requirements.txt
+export OPENBLAS_NUM_THREADS=1
+for dir in supplement revision_3??; do
+    (
+        cd "$dir"
+        sha256sum -c SHA256SUMS
+        for program in verify_*.py; do
+            python "$program"
+        done
+    )
+done
+~~~
+
+The [new verification](revision_345/verify_phase_and_shear.py) checks 70 circular channels, 20 phase inversions and 24 stress comparisons. Its [reference output](revision_345/phase_and_shear_checks.txt) uses synthetic inputs. A trial slope of 0.01 at unit dimensionless frequency gives a transmitted angle of 0.009999837276 radians and a reflected-power contrast of about 1.014 × 10⁻⁶.
 
 <details>
 <summary>Match each program to its recorded output</summary>
@@ -142,11 +113,32 @@ sha256sum -c SHA256SUMS
 | verify_joint_twenty.py | joint_twenty_checks.txt | All seventeen phase coordinates and three strains in one stationary problem |
 | verify_strength_projection.py | strength_projection_checks.txt | Constrained third derivative and finite contrasts over five strengths |
 | verify_revision_324.py | verification_324.txt | Conditional radio profile, strength ratios and Proposition X.3A |
+| [verify_direct_probe.py](revision_325/verify_direct_probe.py) | [direct_probe_checks.txt](revision_325/direct_probe_checks.txt) | Direct probe term |
+| [verify_signed_flux.py](revision_326/verify_signed_flux.py) | [signed_flux_checks.txt](revision_326/signed_flux_checks.txt) | Signed displacement flux |
+| [verify_mixed_voltage.py](revision_327/verify_mixed_voltage.py) | [mixed_voltage_checks.txt](revision_327/mixed_voltage_checks.txt) | Mixed voltage and magnetic response |
+| [verify_lapse_moment.py](revision_328/verify_lapse_moment.py) | [lapse_moment_checks.txt](revision_328/lapse_moment_checks.txt) | Lapse variation and the mixed moment |
+| [verify_magnetic_curvature.py](revision_329/verify_magnetic_curvature.py) | [magnetic_curvature_checks.txt](revision_329/magnetic_curvature_checks.txt) | Magnetic curvature |
+| [verify_mixed_compliance.py](revision_330/verify_mixed_compliance.py) | [mixed_compliance_checks.txt](revision_330/mixed_compliance_checks.txt) | Mixed compliance |
+| [verify_interface_reaction.py](revision_331/verify_interface_reaction.py) | [interface_reaction_checks.txt](revision_331/interface_reaction_checks.txt) | Interface reaction |
+| [verify_coupling_identification.py](revision_332/verify_coupling_identification.py) | [coupling_identification_checks.txt](revision_332/coupling_identification_checks.txt) | Identifiability of the coupling |
+| [verify_signed_response.py](revision_333/verify_signed_response.py) | [signed_response_checks.txt](revision_333/signed_response_checks.txt) | Signed electric and magnetic responses |
+| [verify_reflected_powers.py](revision_334/verify_reflected_powers.py) | [reflected_powers_checks.txt](revision_334/reflected_powers_checks.txt) | Reflected powers |
+| [verify_joint_solution.py](revision_335/verify_joint_solution.py) | [joint_checks.txt](revision_335/joint_checks.txt) | Joint source and probe solution |
+| [verify_reciprocal_reactions.py](revision_336/verify_reciprocal_reactions.py) | [reaction_checks.txt](revision_336/reaction_checks.txt) | Normalized reciprocal reactions |
+| [verify_illuminated_stress.py](revision_337/verify_illuminated_stress.py) | [stress_checks.txt](revision_337/stress_checks.txt) | Illuminated reciprocal stress |
+| [verify_stress_contrasts.py](revision_338/verify_stress_contrasts.py) | [contrast_checks.txt](revision_338/contrast_checks.txt) | Dimensionless stress contrasts |
+| [verify_null_phase.py](revision_339/verify_null_phase.py) | [phase_checks.txt](revision_339/phase_checks.txt) | Relative optical phase |
+| [verify_coherent_response.py](revision_340/verify_coherent_response.py) | [coherent_checks.txt](revision_340/coherent_checks.txt) | Coherent boundary response |
+| [verify_illuminated_response.py](revision_341/verify_illuminated_response.py) | [response_checks.txt](revision_341/response_checks.txt) | Illuminated reciprocal response |
+| [verify_spatial_rank.py](revision_342/verify_spatial_rank.py) | [rank_checks.txt](revision_342/rank_checks.txt) | Spatial rank of remaining stresses |
+| [verify_local_stress.py](revision_343/verify_local_stress.py) | [local_checks.txt](revision_343/local_checks.txt) | Local stress coefficient |
+| [verify_independent_term.py](revision_344/verify_independent_term.py) | [independent_checks.txt](revision_344/independent_checks.txt) | Independent signed term |
+| [verify_phase_and_shear.py](revision_345/verify_phase_and_shear.py) | [phase_and_shear_checks.txt](revision_345/phase_and_shear_checks.txt) | Transmitted rotation and high-frequency shear |
 
 </details>
 
 ## Attribution
 
-Cite Henry Arellano-Peña, *What Does a Five-Sigma Polarization Rotation Identify? Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION*, version 3.24 (2026), together with the commit used for reproduction.
+Cite Henry Arellano-Peña, *What Does a Five-Sigma Polarization Rotation Identify? Cosmic birefringence, dark energy and constitutive accessibility in TCGS–SEQUENTION*, version 3.45 (2027), together with the commit used for reproduction.
 
 © 2026 Henry Arellano-Peña. The article and original computational supplement are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party materials retain their respective terms.

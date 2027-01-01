@@ -1,0 +1,10 @@
+Voltage, displacement, determinants and normalized optical curvature: exact
+Material Hessian, both loads and all stationary curvature terms: exact
+Two-sign reconstruction: exact for 12 trials including both orientations
+Flux-preserving transfer and the mixed weight/shear formula: exact
+Positive internal compliance controls: exact at 0, +1, -1
+Opposite ordering threshold 21, shear loads, field correction and curvature: exact
+Poisson mean 0.041473242664 0.041473243583
+Odd shear curvature 0.761399825899 0.761399828295
+Rejected curvature-only magnitude 1.8510265304 1.8510265334
+All zero-mean longitudinal shears 0.7667067265 0.7667088905

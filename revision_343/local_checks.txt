@@ -1,0 +1,10 @@
+Coordinate trace, bordered envelope residual and moving-constraint check passed.
+Stationary scalar background, differentiated conormal and AQUAL flux checks passed.
+Stationary pure scale curvature and relaxed gradient symbol passed.
+Two grids and both conormal conditions passed for 24 scalar tangent solves.
+fixed C: (norm E, norm scalar trace) at modes 1 and 256 (2.199142, 0.736555) (2.081669, 0.000017)
+fixed mean: (norm E, norm scalar trace) at modes 1 and 256 (0.962446, 0.149793) (2.081666, 0.001060)
+Surface trace, separate current traction and sheet limit verified.
+24 signed pairs passed, including zero, oscillatory and evanescent cases.
+Eight local interval tests passed, global odd contribution cancels.
+Signed trial -0.375. Last binned result -0.375074 with RMS errors 0.000058 and 0.000064.

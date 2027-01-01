@@ -1,0 +1,14 @@
+Wedge determinant, pullback, trace correction and failed integrability check passed.
+18 supported stationary tangents passed with variable metric, weight and conormal.
+Dual gradient and two blind controls passed. Bordered work equality at t=1: -9/32
+24 dual work slope and clock reconstructions and 6 zero controls passed.
+15 one-frequency tests passed with 3 loading directions and 32 depths.
+All 5 two-depth ramp tests passed, including both oscillatory and hyperbolic channels.
+72 finite illumination tangents passed, including blind normal laws and a cutoff.
+Three nonlocal controls passed reflection, peak, pattern rank and sphere-average tests.
+36 weak source-zero pairs passed winding, parity and finite-index bounds.
+Six two-direction intervals passed, with equality only for the ramp controls.
+12 source trace controls passed for the signed slope, L(1) and both tails.
+Variable-admittance checks passed for paired products, two traces and end scales.
+Exact trace rank, triangular coefficients and 3 rank-one interference inversions passed.
+6 full-rank numerical trace matrices passed for linear and curved profiles.

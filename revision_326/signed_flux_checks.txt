@@ -1,0 +1,16 @@
+Reciprocal flux contrast / (chi Fstar A) = 2
+Normalized electrode difference for the Y fixture: -4*xi
+Normalized four-preparation difference: -64*xi/35
+Common variance of the two modulated strengths: 81517/175175
+Harmonic bridge: both complete curvature jets through order 5 agree at the two marks.
+Curl symbol controls: 105
+Normalized pairing, norm squared, squared bound coefficient: -32/2835 5632/99225 2/891
+Finite control: (2, 4, -1, 0.04710386687836488, 0.023688968483956716, 3.3459572438837655)
+Finite control: (2, 4, 0, 0.0, 0.0, 0.0)
+Finite control: (2, 4, 1, 0.04710386687836488, 0.023688968483956716, -3.3459572438837655)
+Finite control: (3, 9, -1, 0.04734396960426511, 0.023688968483956716, 3.345899147474392)
+Finite control: (3, 9, 0, 0.0, 0.0, 0.0)
+Finite control: (3, 9, 1, 0.04734396960426511, 0.023688968483956716, -3.345899147474392)
+Finite control: (4, 16, -1, 0.04734493577031962, 0.023688968483956716, 3.345887559545181)
+Finite control: (4, 16, 0, 0.0, 0.0, 0.0)
+Finite control: (4, 16, 1, 0.04734493577031962, 0.023688968483956716, -3.345887559545181)

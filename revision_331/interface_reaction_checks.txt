@@ -1,0 +1,10 @@
+Embedding, volume, surface, scalar gradient and dilation identities verified
+Shear reduction, positivity threshold, reaction and constraint force verified
+Helicity signs and tilted face balance verified
+plus support 0.000280530066 0.000280531390
+plus optical_requirement -0.000039292304 -0.000039292301
+plus released 0.000000000000 0.000000000000
+minus support -0.000345528991 -0.000345528169
+minus optical_requirement -0.000059817549 -0.000059817545
+minus released 0.000000000000 0.000000000000
+Released opposite stiffness = -3/4. Required relaxed restoring stiffness > 3/2.

@@ -1,0 +1,7 @@
+Static slab and sharp bound verified, including 1000 semidefinite matrices
+Finite pencil bound attained at two frequencies with four real variables
+Reflectionless indefinite maps matched at four designated frequencies
+Characteristic expansions for three pulse onsets agree through six orders
+Early kernels, 18 signed delay inversions, 12 window bounds and the force adjoint verified
+48 two-column wave solves checked against the force, flux, transpose and ramp identities
+Controls only. No inferred electromagnetic coupling.

@@ -1,0 +1,179 @@
+Historical record of version 3.44, pages 54–55, extracted from the printed PDF.
+For the current inventory use program_checksums.sha256 in the root of the version 3.45 archive.
+
+Data and computational availability
+The numerical supplement verify_birefringence.py reproduces the angle combinations, response intervals, Fourier
+coefficients, synthetic experiments and linear-algebra checks from the constants printed here. The results directory
+contains the numerical tables and replicate-level estimates. The two-field experiment uses NumPy’s default
+generator with seed 20261229. No empirical sky maps or precursor catalogue rows are included. The survey
+measurements belong to the cited analyses. The curves and the examples in Figures 1–4 can be regenerated
+directly from the displayed equations.
+The independent script verify_constitutive_closure.py checks the response traces, normalizations, boundary
+bound, exact profiles and three-bin relation using synthetic inputs. Its reference output is constitutive_checks.txt.
+The numerical coefficients chosen to test the identities have no status as estimates of a physical coupling.
+The program verify_weights_and_scale.py checks the weights, the 312-field design (seed 20261230), the
+redshift transfer, endpoint bounds and joint contrast. Its reference output is weights_and_scale_checks.txt.
+The program verify_six_variations.py uses SymPy 1.14.0 to test the exterior derivatives, both homogeneous
+controls, the circulation modes, the integrability condition and the force formula. The verification ZIP includes its
+output and the table six_variation_controls.csv.
+The program verify_backreaction.py checks the stationary derivatives, optical closure, susceptibility, homoge-
+neous obstruction, crossed waves and both meshes by exact arithmetic. Its outputs are backreaction_checks.txt
+and backreaction_mesh.csv.
+The program verify_mixed_functional.py checks the signed fourth derivative, the two wave envelopes, the
+Maxwell controls, gradient reconstruction, the rotational closure equations and the factor of two in Eq. (H.18). Its
+outputs are mixed_functional_checks.txt and mixed_controls.csv.
+The program verify_traction.py tests the stress identities, the four boundary preparations, the quadratic
+response space, the conditional metric and the corrected flux. Outputs are traction_checks.txt and traction_work.
+csv.
+The program verify_embedding.py checks the embedding, bulk equation, projected current, normal bracket
+and propagation speeds. It produces embedding_checks.txt and embedding_controls.csv.
+The program verify_potential.py checks the constrained potential, field redistribution, radial transfer and the
+two phase meshes. Its outputs are potential_checks.txt and potential_controls.csv. The original two-dimensional
+prototype [53] is archived separately under supplement/source/ for the diagnostic check.
+The program verify_weight.py tests the weight reconstruction, spatial decay rates, stationary walls and
+the ranks of the two discrete problems. It writes weight_checks.txt, wall_response.csv, wall_slabs.csv and
+weight_mesh.csv.
+The program verify_spectra.py tests the coupled equilibrium, the gradient limit and the recovery of the spectra
+from finite slabs. It writes spectra_checks.txt, decay_spectra.csv and response_slabs.csv.
+The program verify_compliance.py checks the constrained derivatives, boundary conditions, shape response
+and directional tests. Its outputs are compliance_checks.txt, compliance_slab.csv and embedding_response.csv.
+The program verify_signed_variation.py checks moving traces, work and optical variations. It writes
+signed_variation_checks.txt, matched_current.csv and signed_graph.csv.
+The program verify_signed_traces.py checks signed derivatives and scalar field relaxation.
+It writes
+signed_traces_checks.txt, signed_cell.csv and signed_paths.csv.
+The program verify_contrast_registration.py checks the contrast and optical transfer. It writes contrast_regis
+tration_checks.txt, binary_certificates.csv and contrast_bounds.csv.
+The program verify_stationary_branch.py checks the spatial stress, the stationary branch and the independent
+stiffness test. It writes stationary_branch_checks.txt and plateau_stiffness.csv. In the original numerical records
+for the pure-axis tests, values labeled as conditional optical coefficients encode the arithmetic conversion −k/2.
+The interpretation of these columns requires the separate angular and optical hypotheses described in Appendix L.
+For Appendix R, verify_six_optical.py checks the field and excitation columns, and verify_binary_closure.py
+checks the full mesh matrices and the averaged work.
+The corresponding tables are optical_columns.csv,
+optical_jets.csv, optical_mesh_columns.csv, binary_closure.csv and six_work_fractions.csv.
+For Appendix S, verify_phase_onset.py checks the cancellations, verify_phase_response.py supplies
+phase_logweights.csv and the angle bound, and verify_weight_registration.py tests the equilibrium and the six
+optical columns. The additional comparisons in Sections 5 and X.6 use the displayed loss and tabulated slopes.
+Proposition X.3A gives the exact minors and simplex bounds needed for the carrier test. The other programs
+check the two SPICE-RACS estimates, the CMB forecast, the torus periods, the stress, the paired derivatives,
+the isotropic speed bound and the continuum and discrete boundary solutions. The reference run used Python
+3.12, NumPy 2.3.5, SciPy 1.17.0 and SymPy 1.14.0. The forty-seven SHA-256 digests below identify the original
+programs. The file SHA256SUMS also covers their numerical outputs.
+54
+Reproducibility files. The historical archive is retained for comparison.
+TCGS_Cosmic_Birefringence_Verification_v3_23.zip contains the unchanged version 3.23 set of forty-seven
+programs, dependency list, reference outputs, numerical tables and instructions. The programs are also attached
+individually.
+Public code and references. The six unchanged version 3.3 programs and their outputs are archived at
+github.com/hyrucanji77/Five-Sigma_Polarization, commit 411590512d7a. The verification ZIP at this commit
+covers those six programs. The 3.23 archive adds programs 7–47. The repository snapshot also contains the
+annotated reference index for the original 46 entries.
+Verification of Appendices T–X. Programs 25 through 29 check the source columns, the local transfer test,
+the two optical variations, the field-history integral and the carrier fluxes. The new tables are source_columns.csv
+and optical_tangents.csv. Programs 30 through 32 verify the work derivatives, moving interface and two-ended
+optical response in Appendix U. Programs 33 through 36 check sheet relaxation, reciprocal end responses, the
+optical cell solve and the forward measurements. Programs 37 through 41 check the endpoint fields, sampling
+geometry, interior variations, volume integrals and stability. Programs 42 through 47 check the coupled phases,
+two currents, affine strain, independent volume solves, twenty simultaneous responses and the strength contrast.
+Verification program
+SHA-256 digest
+verify_birefringence.py
+6262a76b9aeb508ebeafc4ba134c87edb2e07ee0bcee656bf1ec1acbd60e0f29
+verify_calibration_cmb.py
+79bbce3ab2cfab85909b53e785cbb674a9d897b35299d7be0ff30aa23550cbe7
+verify_constitutive_closure.py
+63975f4bf6b5dc447927b6d4d8582f60c6382f3f45fd08ba137f59c37ec968c6
+verify_readout.py
+08108e3d5d013fff6c8b53a81b7603c5b3ec1cb1c34f4978eb536843bae919dd
+verify_reciprocal_bvp.py
+fe5765f3c71d22e12024ef9107302e13d36621277cd25ec9f2606e5d27187cb0
+verify_weights_and_scale.py
+f0ceede30abbe205445bdd66b795e4611f1b5182672de55346896ff6d4475268
+verify_six_variations.py
+524ebc470498d643223061a52b65e6347fe449517283548323dcdfe55821a5dd
+verify_backreaction.py
+8237bf6923f8c6811d1c689d63aa88ac99f899398ada469d51010239eb76f60a
+verify_mixed_functional.py
+292444039d0c5b6640dc420cdb757529e255d685c72e2c54fb2e2caa1f1b12d2
+verify_traction.py
+29fae8f183e372cd8ffd98b3affd40909b12bbe891704e999dcc9a422bf8f4ee
+verify_embedding.py
+aaa4c44fcaf899515f609102f3425de4565e94c4fa1aa2c7cae329af7baf4734
+verify_potential.py
+51582a238217d3bc3de3680d51ff2e44817fb5f3a267060dd2e0f1628c3a06bc
+verify_weight.py
+c3574a950f0d21ad269bd0b1a8d9d394803519e1d8a17c96c2534b0450958626
+verify_spectra.py
+aba1393e0ca009e0401b7a5eaa791a20b5b948d8778f6dbd1223b3b8ce27a763
+verify_compliance.py
+00e19d3e0fbd26d0765a3ada0d0e6df32d5f3ca7d27a2e93c5c1d8a111c3a1b1
+verify_signed_variation.py
+4dd4114b2d01e60b5a2ab515d6690afa44125ac4689ab0787bee3218c9cfc7c2
+verify_signed_traces.py
+d42972f5a6759ab1e5668710edc84d897e4671d374d36fdd8ef9ab1be1e4fa04
+verify_contrast_registration.py
+84c996c89202b8e7e0681e1c07d183ae2a0d57d6ae371d8cd34630476e08a4e7
+verify_stationary_branch.py
+fd316a17a0a7f757413e4068f62b5b721d4ef27bdd639a9c5dc91d49aab811ca
+verify_six_optical.py
+b7764eec1a241193c95c92f7d380da96685342a42717ab0271b18a706a997d91
+verify_binary_closure.py
+76beed4c955f95730d1341e6be070ddc5aa65f8c3c6819640106e1e8ce9ecba9
+verify_phase_onset.py
+67d8021d7ecd7f79d4b93591e39d7efb0b9f1ecd4ffa21a5aab847b757a90f84
+verify_phase_response.py
+4d7949d052012512d7ed9e49fe1bfd9832d67ad627bad0ac417e87dd1fba858b
+verify_weight_registration.py
+efd7f2a441779d77e39bb33f94b0a456d319b068b454ebe063df9a95c07dc366
+verify_source_columns.py
+462794327fbd277354d515fdf1f98e6af889ec39244ae4b0ea848b19a188df99
+verify_jet_transfer.py
+79cceaa9fa269209868875264b58652f22b8f882788b697abc419b308c2ce5eb
+verify_optical_tangents.py
+2896c5cf277bb5fc0700b96a0f466af9dfa789fb4691b51445c1845a7c3513a0
+verify_optical_area.py
+4b1e8ff3fa61e0034b01ad3d9790afe688ba2b39a8e508e4a2d83e9ff89c465c
+verify_carrier_flux.py
+ce01dd8b48663695a5332ffd2110be9236b8e38128022104ba4597548c3b6449
+verify_work_transfer.py
+e7a3a596ef3b0acab3f1bf3d97886c8229ee9b8fbb3f5aba2f57c89e09714fec
+verify_interface_shape.py
+f7c91d65dae2fd443e580d74fe857b39438238b61e453b551fefe32f6c14cf84
+verify_end_work.py
+b32323f27692561ecc807c939c1d17ca0bc0a4184658d6995f2ed36ff871affe
+verify_sheet_relaxation.py
+d8d50ad958849e0139b9e9fa319872201650d0fb7d5525cbfd15921b1c2da20f
+verify_reciprocal_ends.py
+a9d7ae1ecb361ff93b018285d180f9253a8d41a0afdd65ee87095b1ae9e2f1f8
+verify_cell_end_response.py
+2468e166105970d3781b049b521dfa24403ef08a9b29bf488ca679fc87d1aa98
+verify_forward_readout.py
+b06ce369cac8cd7aa41332f0ce6cb917780fe49796d84dafaf4a1a3fdbad1062
+verify_source_endpoints.py
+fc4c3b9f839c73dc7eb60a26b409c57985bbbbfe9539a28ff09188dee5405b70
+verify_endpoint_frames.py
+1a7c1b4c3fd0d20d54a4591e666032d9dcdaee9e279ec39df317911a59dd35b3
+verify_bubble_fields.py
+33f327a3f70689743c6eba0919b92fbde00d96d859f73f69b2af596a2e649eae
+verify_volume_quadrature.py
+ec7467305e4da3645658159246121a31b42cf788bdac773ebb01cfb3c972cbce
+verify_endpoint_fields.py
+61b79686a7a495d77896601ced13e238cbd05ee1eaf928ed2ec1ab6deb03c4c9
+verify_multiphase_cell.py
+ef9009a505f9e10dcadb24e9a064354396d09c6cf2a9bb105ad73f8af7bcee0b
+verify_carrier_modes.py
+0f357c1940541f85e2af8b7ec5064f1679e61ecdcbe8d167a4b0132c9f61aa17
+verify_affine_joint.py
+6b5b47ed5e5b7daec9915c380424cdcf7a5d506f934d0090ed134d3b8409da6d
+verify_affine_volumes.py
+d27adee0ae369786df6505e5f3f3391850ade0309118af8b4cedfd3a3f18ac6c
+verify_joint_twenty.py
+94aa866c94bd9279c365cf501bc0fd4263a352fdfa414f8237149ff770f03513
+verify_strength_projection.py
+c8c4423a40d950db2744b9773233d345e465bddf050907f65090395208df59b9
+Source access. The attached reference_index.csv lists the source locations for all 55 entries. The bibliography links
+directly to the embedded manuscripts for Refs. [8, 9, 12, 13, 31, 33, 41, 42, 43, 44, 48, 49, 52, 54]. If the viewer blocks
+attachments, save the PDF locally and open its attachments panel in a compatible reader. The historical ZIP retains
+the 3.23 map. For all 68 programs and the current map, use TCGS_Cosmic_Birefringence_Verification_v3_44.zip.
+55

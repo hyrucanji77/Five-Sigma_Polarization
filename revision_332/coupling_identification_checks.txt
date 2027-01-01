@@ -1,0 +1,7 @@
+Stationary recurrence, moving geometry, projected rates and null mode verified
+Central candidates, signed tilt profiles, inverse rates to order six and rejection tests verified
+Equal unprobed and first-lift data with distinct relaxed quadratic traces verified
+plus 0.007511067722 0.007511067936 0.001877537443 0.001877537498 rejected
+minus 0.009284259545 0.009284259798 0.002320631522 0.002320631586 rejected
+held_unit 0 0 0 0 conditional_zero
+released NA NA NA NA indefinite

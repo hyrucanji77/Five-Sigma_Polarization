@@ -1,0 +1,6 @@
+Conformal source, mixed Hessian and transfer identities verified
+42 independent two-component Maxwell integrations agree with the ramp solution
+48 intensity reconstructions verified, including 6 nonlinear channel checks
+Perturbation test on two circular channels: signed differences 0, 2, -2, 8
+12120 signed inversions verified, plus zero and invalid data checks
+Synthetic controls only. No experimental response or sky normalization used.

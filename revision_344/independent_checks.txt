@@ -1,0 +1,13 @@
+Exterior-current ranks 3, 5, 6 and all six coordinate pairs verified.
+Scale homogeneity and a normal-blind witness verified.
+All 24 Maxwell polynomial basis states and trial-independent signed jets verified.
+Singular mark with a divergent tangent and smooth reduced matrix passed.
+Three constrained optical tests passed, including the re-centered total work.
+Normalized quadratic transport and two harmonic-texture continuations passed.
+42 variable-admittance drives and three 12-by-12 paired sample tests passed.
+Harmonic derivative work, vanishing reciprocal variation and two local trace parts passed.
+Hamiltonian scale transport, scalar end conditions and first two observed rows passed.
+Power-law controls of both signs passed the source, Jacobi, trace and axial tests.
+Six signed work tests, moving carrier and wedge projection passed.
+Two scalar observation rows, symplectic pairing and slope obstruction passed.
+15 scalar index tests and 32 signed controls passed. Trace and axial RMS errors < 2e-9.

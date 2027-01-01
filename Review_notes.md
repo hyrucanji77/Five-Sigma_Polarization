@@ -1,7 +1,262 @@
-# Reading guide for version 3.24
+# Reading guide for version 3.45
 
 **What Does a Five-Sigma Polarization Rotation Identify?**  
-Henry Arellano-Peña · 30 December 2026
+Henry Arellano-Peña · 1 January 2027
+
+## Version 3.45
+
+Read Theorem 8.8 in Section 8.10 first. In the specified local class the leading signed interaction has one form. At fixed intercept the unilluminated source data leave one slope free. The proof covers regular stationary relaxation. Appendix Y classifies the allowed terms and Appendix AF gives the comparison of joint actions. The restriction concerns the supplied reduction of the ECL.
+
+| Where to look | What to test |
+| --- | --- |
+| Article, Sections 8.10 and 9 | Compare the affine law with a measured phase on a registered ramp. Distinguish shear stationarity of the dark branch from released or supported shear under illumination. |
+| Supplement, Section AG.4 | The calibrated transmitted phase is strictly increasing on the continuous branch. At unit dimensionless frequency a trial slope 0.01 gives 0.009999837276 rad. The signed reflected-power contrast is about 0.000001014. |
+| Supplement, Section JS.111 | The range in (JS.52) falls as 3 times the squared slope divided by frequency. The actual exit reaction tends to one quarter in the specified units. A standing wave has a different limit. The operator test has no universal decay law. |
+| Supplement, Sections JS.118 and JS.135 | JS.60 checks the metric-vacuum hypothesis with a constant intercept. The assumed optical law already removes the independent signed term. |
+
+Program 69 reproduces these numerical checks. Use program_checksums.sha256 at the root of the current verification ZIP. The 68 earlier programs have been retained. The historical page numbers below refer to their own versions. Use the v3_45_page and v3_45_part columns of equation_map.csv for the present edition.
+
+## Independent signed response in version 3.44
+
+The 1027 earlier numbered equations keep their original pages and numbers. Sections JS.116–JS.135 add Eqs. (JS.272)–(JS.309), beginning on page 413. Program 68 is in revision_344. The references start on page 433.
+
+1. Start with Eq. (JS.271) on page 411. Sections JS.116–JS.119 extract the independent signed term before using the conformal equation. Compare [9], Eqs. (6)–(8), [12], Eqs. (16)–(24), [13], Eqs. (101), (119) and (130), and [33], Appendix A. A zero ambient wedge projection of a single carrier does not exclude a cross term between different carriers.
+2. Sections JS.120–JS.123 test stationary elimination with singular material blocks and a variable-admittance propagation law. The matched-state theorem requires stability only on the constrained tangent. The two frequency quadratures have dense joint span. Projected conditions leave the discarded amplitudes to be checked independently.
+3. Sections JS.124–JS.127 give the crossed-current construction, two examples with additional content dependence, and a single-scalar endpoint test. The optical gradients are local solutions. No boundary measurement is supplied by these constructions.
+4. Sections JS.128–JS.133 derive the simultaneous scalar obstruction and its exact power-law exception. Compare the nonlinear function in [13], Proposition 14.1. The proof requires the full weak trace equation on a band, axial conservation on the dark branch, fixed metric during the driven test and an algebraic signed work with no scalar gradients. The control with a pure power law has a deliberately chosen potential and signed interaction.
+5. Sections JS.134–JS.135 give the symbolic and numerical checks and distinguish the conditional numerical zero from a universal prediction. Non-exhaustion follows the scope in [43], Theorem 5.3, Remark 5.4 and Corollary 5.5.
+
+## Local stress in version 3.43
+
+The unified article keeps all 993 prior numbered equations and their pages. Sections JS.98–JS.115 follow the spatial rank analysis and add Eqs. (JS.238)–(JS.271). The printed references start on page 413. Program 67 is in revision_343. The two source volumes and the previous embedded manuscripts suffice for the cited material.
+
+1. Start with Eq. (JS.220) on page 385. It states a necessary coefficient under full conformal balance. Sections JS.98–JS.101 calculate a product column before imposing balance, using [12], Eqs. (16)–(24), and [13], Eqs. (101), (109), (112) and (130). A scalar trace can have nonzero response with zero local coefficient.
+2. Sections JS.102–JS.106 separate free stability, a moving scale, a support multiplier and elimination with local constraints. The partial derivative at fixed field and momentum can differ from the derivative along a spatial preparation.
+3. Sections JS.107–JS.108 check content, gauge and embedding terms against [8], Sec. 6.1, [9], Eqs. (6)–(8), [13], Prop. 9.1, [31], Criterion 9.1, and [33], Sec. 8. The material-current traction is a shape derivative.
+4. Sections JS.109–JS.111 use the reflection of the signed frequency. The exact all-or-none conclusion for the weak trace equation assumes a common dark solution rule and no residual finite patterns. If a finite-dimensional output is projected away, that part must still be tested separately.
+5. Sections JS.112–JS.115 give a conditional inversion, numerical tests and the source criterion. The slope of −0.375 is imposed on synthetic data. No coupling is fitted to the sky angle. The ECL distinction follows [43], Theorem 5.3, Remark 5.4 and Corollary 5.5.
+
+## Spatial rank in version 3.42
+
+The single article preserves all 957 earlier equation numbers and page positions. The new material comprises Sections JS.80–JS.97 and Eqs. (JS.202)–(JS.237). Use the original 19 and 20 volumes for the source locations indexed below. No additional manuscript is required.
+
+1. Sections JS.80–JS.83 distinguish the explicit scalar trace, the required compensator and the admissible metric variations. Compare [12], Eqs. (16) and (20)–(24), [13], Eqs. (101), (109), (112) and (130)–(134), and [9], Eqs. (6)–(7). The reduced scale Hessian is singular when its only local potential vanishes in the manner stated. The finite-drive sign argument needs its own sign hypotheses.
+2. Sections JS.84–JS.87 give the held reaction, exact ranks, projected rank and completeness. Count distinct values of the wave parameter before counting spatial columns. The nonzero compensating trace has dense closed span on a continuous frequency interval. A vanishing sensitivity restricts what is observed.
+3. Sections JS.88–JS.91 separate a local trace coefficient from compact response and derive the end-force and material-current observables. The two CSV files distinguish an imposed test operator from recoveries using synthetic integrated forces. Only an independently computed operator could supply a numerical prediction.
+4. Sections JS.92–JS.95 give the pressure inversions, two-frequency gain cancellation, finite-aperture conditions and a quantitative bound on apparent low rank. The definite pressure form requires registered entry coordinates. The two-ratio result requires separable gains and the stated phase range.
+5. Sections JS.96–JS.97 summarize checks and the scope of each branch. A material surface current, a distributed metric constraint and a free local metric equation have different variational meanings. The calculations do not set the universal optical coefficient to zero.
+
+## Illuminated source response in version 3.41
+
+The single article preserves the numbers and page locations of all 910 earlier equations. The equation map contains 957 entries. Program 65 tests the continuation of (JS.149).
+
+1. Sections JS.59–JS.64 distinguish the derivative of the measured quantity from the reciprocal field and its kinetic stress. Fixed conormal, fixed tangential flux and supported metric are explicit choices in the local solution. In the dual work experiment the two controls move together. Compare the trace and normal channel in the blind cases.
+2. Sections JS.65–JS.66 use three signed readings in each polarization at a common frequency. The unknown sensitivity must multiply the same local product in the three drives. The two-depth formula requires a known phase branch. The numerical integral in three_probes.csv runs from 0.025 to 0.975. With variable admittance its target is half the integral of the optical gradient divided by admittance.
+3. Sections JS.67–JS.68 allow nonlocal response under fixed linear maps. A reflection centre determines the ratio of coupling to clock. Detector reach is relevant for recovering the clock.
+4. Sections JS.69–JS.75 reconstruct from the zeros of an active local response. In spectral.csv the first gap and the ratio are distinct quantities. The two-direction interval uses a known clock. The bound on the half-gap uses profile norms. The Green sums pair signed inverse frequencies before summation. The variable-admittance calculation needs a nondispersive continuation and matching endpoint normalization.
+5. Sections JS.76–JS.79 test the role of remaining trace patterns, give numerical controls and exhibit the failure of uniqueness for the reported geometric inputs. Within the specified class the result under free conformal variations is a necessary condition. No coupling was fitted to the sky rotation.
+
+## Coherent response in version 3.40
+
+The paper remains one article. All 874 earlier equations retain their numbers and pages. This version has 910 numbered equations and 64 verification programs.
+
+1. Sections JS.45–JS.47 solve the two source constraints separately. Under equal right waves, the sign disappears from the limiting normal field and stress. Opposite right phases recover the sign in the left source reading. Fixed mean and fixed conormal cannot be silently imposed together.
+2. Section JS.48 proves the finite-frequency interval in (JS.129). Apply it only without an electric zero or an independent optical current sheet. Sections JS.49–JS.51 show what six power readings identify, how to test matched lead admittance and how to eliminate frequency-independent sheets from a bulk moment.
+3. Sections JS.52–JS.53 replace induction nulls with electric nodes. For the finite-drive affine spectrum keep intensity times squared frequency fixed. The integral in (JS.144) applies much more generally and requires subtracting the nodal reference before integration. The two channels in (JS.145) can have different mode indices.
+4. Sections JS.54–JS.56 use a left electric node and the local source response. Equation (JS.148) holds intensity times frequency fixed. Equations (JS.149)–(JS.150) recover the endpoint contrast for a general smooth profile, with the clock and spatial gains removed. Data must be comparable across frequencies. Small differences make the limit sensitive to noise.
+5. Sections JS.57–JS.58 distinguish numerical checks from the physical determination. The clean two-sided optical limit in (JS.154) is compared with independently registered changes of the material state. The numerical trials in the archive do not constitute such observations.
+
+Program 64 integrates the original curls for both source constraints. Its first CSV contains six pairs of electric-node frequencies, including three at finite illumination. The signed trial slope is −0.6. Its second CSV crosses three signed inputs, three frequency conversions and three profile shapes. Negative and positive zero can result from extrapolating noiseless records to seven decimal places.
+
+## Relative optical phase in version 3.39
+
+All 847 earlier equations retain their numbers and pages. This single paper contains 874 numbered equations and 63 verification programs.
+
+1. Sections JS.34–JS.35 derive the signed phase from the two right fields and solve for the left drive. The observable is the relative phase of two waves at a fixed plane. It differs from a cosmological polarization rotation.
+2. Sections JS.36–JS.38 use the two induction nulls. Compare (JS.101) with the weak ratio (JS.103). Pair the oscillatory roots only. The nodeless solution of Proposition JS.22 occurs in just one channel for a nonzero slope. Equation (JS.106) quantifies the first nonlinear departure for the paired roots.
+3. Section JS.39 compares two limiting experiments on a more general interior. Equation (JS.107) is the signed low-frequency test. Equation (JS.108) takes the weak limit first and assumes a sufficiently broad nondispersive response.
+4. Sections JS.40–JS.41 isolate the axial pressure at an electric node. The derivative ratio (JS.110) needs an isolated inner pressure. A net jump can have zero denominator. Five phase settings allow a fixed exterior load in the affine comparison.
+5. Sections JS.42–JS.44 test the proposed path, clock and free-shear identifications, then report numerical controls. The restrictions on the graph and clock comparisons are essential.
+
+Program 63 starts from the curl equations and searches the circular channels separately. Its six CSV rows give synthetic oscillatory pairs, the common spectral parameter z, the required incident amplitudes and the predicted relative phase in radians for a separate preparation. The trial value 0.8 tests recovery. The nonlinear convergence case uses 0.35. Neither value is inferred from the sky or source geometry.
+
+## Dimensionless contrasts in version 3.38
+
+All 824 earlier equations retain their numbers and pages. This single paper contains 847 numbered equations and 62 verification programs.
+
+1. Sections JS.26–JS.28 derive the two contrasts. The isolated current term and the total axial stress have different phase parity. Only use an inversion with its corresponding stress components.
+2. Section JS.29 replaces two intensity levels with two known conormal settings at a single level. The four readings share the same gain and offset. For the original two-level protocol with only a known relative intensity, check (JS.81) before inversion.
+3. In Section JS.30 a nonlinear normal variation agrees with the affine comparison on the dual family through first order. The apparent unit slope recovered with (JS.67) tends to 91/1369 in that example. Section JS.31 gives a test of the dual slope using only the location of a phase null. The inner induction must vanish and the lead preparation must stay fixed.
+4. Section JS.32 explains why the zero-slope result for the spatial projection in JS.19 cannot be transferred to the fixed-conormal drive. Section JS.33 reports synthetic controls. The physical coefficient remains undetermined.
+
+The new CSV holds two polarization labels for each of five trial slopes. The per-wave squared field amplitudes are 1/9 and 2/9. The X columns give the combined axial components divided by the common stress scale. The phase column uses a separate dual preparation and is in radians. Program 62 also tests nonlinear laws and uses high precision to check the small-drive limit.
+
+## Illuminated stress in version 3.37
+
+All 801 earlier equations retain their numbers and pages. This single paper contains 824 numbered equations and 61 verification programs.
+
+1. Sections JS.18–JS.20 distinguish a prescribed metric, a released spatial shear and the additional normal variation. Equation (JS.48) includes diagonal metric and scalar weight changes. The vanishing slope in Theorem JS.11 belongs to the specified spatial projection.
+2. Sections JS.21–JS.22 calculate the exit derivative from a variation of the weak scattering amplitudes. Keep the lead coefficients and reference planes fixed. Dropping the face terms changes the work.
+3. Section JS.23 holds the potential difference fixed. Two beams use the same laboratory circular basis. The sign labels on the phase contrast denote relative phases. In JS.24 the full reciprocal conormal is fixed instead. This separate test requires only the ratio of the two per-wave squared amplitudes.
+4. In the new CSV the first five fields give the ramp frequency, trial coefficient, circular label, normalized derivative and virtual work. M_excess is the integral in (JS.55). The finite-conormal columns use J equal to 1/9 and 2/9. The last column uses a flat strip and u equal to π/2. Each number is a synthetic control.
+
+The code checks 30 weak problems, 30 phase pairs in each of two geometries, ten clamped derivative sequences and ten fixed-conormal problems at two levels. No observed sky angle is an input.
+
+## Reactions derived in version 3.36
+
+All 781 existing numbered equations retain their numbers and pages. The single manuscript now has 801 numbered equations and 60 verification programs.
+
+1. Pages 308–309 distinguish reciprocal stress, work at fixed flux and total momentum balance. Equation (JS.26) gives both normalized reactions at the inner exit. In the illustrated transfer the axial divergence cancels for every slope.
+2. Pages 310–311 give two independent reconstructions. Theorem JS.8 cancels fixed gains and offsets in the normalized spatial response. Theorem JS.9 needs just one face and a common gain. Both require the specified strip, channel convention and frequency scale.
+3. Page 312 explains preparation reversal and the transmission phase check. Page 313 shows how an unchanged optical profile can mask a different variation normal to the dual family. Page 314 separates numerical controls from the physical coefficient.
+4. Program 60 verifies the stress and wave identities, three spatial samples, reaction ratios, six finite-drive sequences and low-frequency phase. Its output and table are in revision_336. Neither the sky angle nor a fitted source constant enters these tests.
+
+## One calculation across the geometry papers
+
+Version 3.35 preserves the labels, numbers and pages of all 756 previous equations. The complete version 3.35 archive contains 59 programs and 781 numbered equations.
+
+| Pages | Question | Result |
+|---|---|---|
+| 297–298 | What can the equations determine jointly? | Every prescribed experiment has its own state. They share the response. A calculated output adds no independent equation. |
+| 299–300 | Does one field serve as source and probe? | The dual branch restricts the normal and tangential fields. Theorem JS.3 requires a specific conversion for a nonzero slope and excludes it for the common stationary harmonic family. |
+| 301–302 | Does backreaction remove the ambiguity? | A regular independent probe changes the state at second order. A grounded specimen is invariant under simultaneous reversal of the coupling and induced electric field. A mixed voltage and magnetic response tests the sign. |
+| 303–304 | What if the reciprocal profile is allowed to respond? | The two mean constraints fix the static fields exactly. The driven layer solves for two complex amplitudes, the longitudinal source component and its boundary reaction. |
+| 305–306 | Can independent data determine the slope? | The two source reactions per transmitted squared field amplitude have a unique signed inverse on the specified frequency range. Equations (JS.23) and (JS.24) test transfer and profile dependence. |
+| 307 | What does the numerical comparison establish? | The two signs preserve the static mechanical reaction and exchange the circular powers. The numerical laws are tests. No observed angle enters. |
+
+### Scope of the source review
+
+The supplied Core 19 governs A1–A4. Core 20 contains the V10.16 geometry and methods preprints. The 14 embedded papers and the full index in reference_index.csv provide the individual source locators. The adopted labels in the manuscript remain bibliographic numbers, independent of the volume contents numbers.
+
+| Source | Location and use |
+|---|---|
+| Core 19, volume 1 | Contents entries 01, 21, 30, 33 and 34 provide the foundation, ECL constraints, gauge dynamics and domain scope. See [8], [9], [44], [43] and [42]. Entry 31, section 51, volume p. 910, reviews an interferometer claim from a different model [55]. |
+| Core 20, volume 2 | Entries 01–05 supply the earlier foam actions, methods, V10.16 source and spectral checks [52], [54], [13], [12], [49]. In [12] see equations (16)–(24). In [13] compare section 5.4, Proposition 9.1, sections 12.1–12.12 and Table 15. |
+| Core 20, volume 2 | Entries 08 and 09 give Criterion 9.1 for interactions [31], and electromagnetic constitutive scope, flux and energy [33]. The latter explicitly separates sectoral response and the ECL on volume p. 373 and discusses the constitutive decomposition on p. 396. |
+| Additional clock studies | [41], Proposition 14, fixes a joint image once the component maps are specified. [48], sections 3.1 and 12.3, distinguishes clock registration from assumptions about a universal transfer. |
+
+The locator indexes each of 105 contents entries by volume, item and both end pages. The three term columns contain volume page numbers matching the exact expressions in the corpus function. The last column gives the intersection of field and response hits. A hit helps locate a passage. It does not assert relevance, and a blank column cannot prove absence. The proofs use the stated equations and hypotheses. The screening does not constitute independent verification of every assertion in the 3,332 pages.
+
+Program 59 also supports rebuilding the optional text locator with Poppler pdftotext and both original 14 December 2026 compilations. From revision_335, supply their local paths in this order.
+
+~~~sh
+python verify_joint_solution.py --corpus TCGS-SEQUENTION_core19.pdf TCGS-SEQUENTION_core20.pdf
+~~~
+
+Text extraction may differ between Poppler versions. The 69 mathematical checks need no corpus files.
+
+## Can the source determine the reflected powers?
+
+Start with Equation (AG.14) on page 288 and Appendix AH on page 290. All 735 earlier equations retain their numbers and page locations.
+
+1. Equations (AH.1) and (AH.2) give the full derivative and the role of relative phase. Two circular powers can be computed from the complex return of one linear launch in the specified rotationally invariant system.
+2. Equations (AH.3)–(AH.5) test direct transfer of the stationary source map. Both stationary examples violate the optical model. Theorem AH.1 gives a sharp lower bound for positive semidefinite maps and explains why a failed comparison cannot be read as a zero coupling.
+3. Theorem AH.2 and Equation (AH.13) recover the coupling from the initial return and from an early interval before the far face contributes. A common real gain cancels in the delay formula. The pulse method requires stronger frequency assumptions. Corollary AH.3 is conditional on a work-conjugate input and output in a retarded response.
+4. Equations (AH.15)–(AH.19) give the momentum and force calculation. Equation (AH.20) checks the complex contrast independently at one frequency. Equation (AH.21) bounds the number of exact reflection matches for the finite pencil and gives an example attaining the bound.
+5. The numerical table in Section AH.6 distinguishes failed registrations, the metric prescription and assigned optical controls. The full source and interface equations have yet to supply a general registered return for the illuminated layer.
+
+The 3.34 verification archive preserves the first 58 programs and the earlier equation map.
+
+## Which signed difference would determine the coupling?
+
+Start with Equation (AF.32) on page 283 and Appendix AG on page 285. All 720 earlier equations remain at their previous locations.
+
+1. Equation (AG.1) reduces the normalized electric–magnetic difference to the change of the identity coefficient. Equation (AG.2) states the zeros from the specified held terms and the metric-vacuum domain law.
+2. Proposition AG.1 reconstructs the signed difference using the intensity along a lossless layer and the transmitted power. The profile need not be linear.
+3. Theorem AG.2 changes the invariant while keeping the reciprocal boundary map fixed. The complex derivative of reflection supplies a signed response. If the optical return depends only on those unchanged data, the derivative must vanish. This restriction goes beyond the general ECL.
+4. Theorem AG.3 uses incident circular polarizations with a common orientation. On the positive linear profile, the stronger power gives the sign and magnitude and the weaker power checks consistency. The power contrast is cubic at small coupling. Noise can hide its sign.
+5. The numerical table contains controlled comparisons only. The supplied source equations do not predict the pair of powers. The 3.33 verification archive preserves the first 57 programs and the earlier equation map.
+
+## What determines the coupling?
+
+Appendix AF begins on page 276. The first 687 equation numbers and page locations are unchanged.
+
+1. Theorem AF.1 and Equations (AF.1)–(AF.5) recover a magnitude from the two signed central work matrices. A second tilt distinguishes the two possible directions when the magnetic launch is unknown. One physical orientation is needed for the sign.
+2. Equations (AF.6)–(AF.17) differentiate the stationary solution, transported metric, fields, surface work, constraints and the secondary quantities of Appendix AE. The recursions apply to each order for which the stated regularity holds.
+3. Equations (AF.18)–(AF.23) give a signed shear test, the optical requirements on the derivatives and a check for stable internal null modes.
+4. Theorem AF.2 derives a zero weight load under a single free scalar boundary target. Corollary AF.3 classifies the compatible two-terminal responses in that class. Equation (AF.27) is an exact conditional zero.
+5. Equations (AF.28)–(AF.29) reject both supported candidates under any common invertible change of terminal coordinates. The table is a numerical exclusion test.
+6. Theorem AF.4 distinguishes source derivatives from the independent quadratic optical response after material relaxation. Equation (AF.32) gives one signed difference that would identify the coefficient within the calibrated affine class. The six-channel test of Theorem 8.5 still checks the operator itself.
+
+The 3.32 archive preserves the first 56 programs and the earlier equation map.
+
+## Which reaction supports the driven source?
+
+Read Equation (AD.4) on page 263 and Appendix AE beginning on page 269. The first 658 equation numbers and page locations remain unchanged.
+
+1. Equation (AE.1) realizes the shear as a motion inside the fixed conformal collar. Equation (AE.4) gives the work of the transported scalars and the surface. A material variation and an ambient variation have different terms.
+2. Theorem AE.1 expresses the reaction through two constrained equilibrium solves. Theorem AE.2 tests positivity of the resulting terminal work. Equation (AE.17) gives the independent optical requirement at the central preparation.
+3. Theorem AE.3 tests strict stability if an overall change of scale is admitted. It imposes no dilation test on a specimen with size fixed by a constraint. Equation (AE.23) gives a separate test of a fixed family of tilted boxes.
+4. Equation (AE.25) applies to free potential data on the complete oriented boundary. The two optical controls instead require independent boundary reactions.
+5. Equation (AE.27) calculates the force of the support in the two constrained phase examples. Releasing it gives the negative opposite stiffness in (AE.29). All numerical work is dimensionless.
+
+The 3.31 archive preserves the first 55 programs and the earlier equation map.
+
+## Can the source determine the mixed compliance derivative?
+
+Read Equation (AC.12) on page 256 and Appendix AD beginning on page 262. The 637 earlier equation numbers and page locations are unchanged.
+
+1. Theorem AD.1 derives a normal stress response. Equation (AD.4) gives the corresponding mechanical reaction. Equation (AD.7) isolates the moving boundary contribution for a fixed conformal ambient metric.
+2. Theorem AD.2 uses the phase and scalar potential equations with free interior variations, constant loading and the specified linear coupling. A compatible stationary family has zero weight load. A stationary solution need not exist for arbitrarily prescribed data.
+3. Theorem AD.3 tests a missing load at one preparation. Equation (AD.13) also bounds the coupling using both compliances at the reference state under the stated positivity hypotheses.
+4. Sections AD.5 and AD.6 retain the full interior field response while restricting the phase and shear variations. Even a positive mixed derivative can conflict with the magnetic and electric work on that same specimen. The examples are mathematical tests with no fitted value of the cosmic rotation.
+
+The 3.30 archive preserves the first 54 programs and the earlier equation map.
+
+## Can a source magnetic curvature determine the optical coefficient?
+
+Start at Equation (AB.17) on page 251 and Appendix AC on page 254. The 613 earlier equation numbers and page locations are unchanged.
+
+1. Equations (AC.1)–(AC.4) distinguish fixed displacement from fixed voltage. The normalized second derivative must lie in [0, 2/3) in the specified affine optical class.
+2. Equation (AC.5) differentiates the complete stationary Hessian. Equations (AC.7)–(AC.12) specialize it to reciprocal loads with material boundary traces. A common conversion of source work to fixed-displacement energy and a fixed carrier flux convention are additional physical assumptions.
+3. Proposition AC.2 solves the internal potential response of a specimen admitting a longitudinal strain. It gives a nonzero curvature outside the optical range. Section AC.5 gives an independent bound for the limit of the finite-dimensional strain calculations. Neither number estimates the coupling.
+4. Theorem AC.3 checks the full pair of work matrices under a common change of controls. The sign depends on an independent orientation. Section AC.7 identifies what the remaining material calculation must supply.
+
+The 3.29 archive preserves the first 53 programs and the earlier equation map.
+
+## What does the lapse variation determine?
+
+Read Equations (AA.16) and (AA.17) on page 245 and Appendix AB on pages 247–253. The 592 earlier equation numbers and page locations are unchanged.
+
+1. Equation (AB.4) gives the exact centered difference at fixed profiles. Equation (AB.8) separates the response of the probes from changes in the material and the assignment of coordinates.
+2. Equations (AB.9)–(AB.11) evaluate the held source, solve a free uniform shear and give the derivative for coupled material modes. Source controls still need independent identification with voltage and magnetic flux.
+3. Theorem AB.1 uses three lapse settings in one electrode orientation. A clamped coefficient constant in space and a change of rank at most one at each setting force zero slope within the affine class. These are additional hypotheses on a candidate reduction.
+4. Equation (AB.17) determines a magnitude from magnetic curvature. Equation (AB.18) gives opposite signs for the longitudinal and transverse moments when the coupling is nonzero. The bounds in Section AB.5 follow from admissible continuum test fields. They are conditional on the trial coupling.
+
+The 3.28 archive preserves the first 52 programs and the earlier equation map.
+
+## What can generate the voltage and magnetic response?
+
+Read Equation (Z.6) on page 234 and Appendix AA on pages 240–246. All 574 earlier equation numbers and page locations are unchanged.
+
+1. Proposition AA.1 evaluates the signed reciprocal derivative on the two finite dual preparations. The scalar and shear cross terms cancel even with coupled constraints. The physical assignment of the two controls remains a separate requirement.
+2. Theorem AA.3 compares longitudinal and transverse electrode pairs. A common direction of ordering of the clamped and relaxed responses forces equality of their mixed entries. This precludes generation of the coupling by that route from a metric-only clamped response. A direct term may survive unchanged.
+3. Equation (AA.14) quantifies how strongly a common ordering must fail to create a given slope in the specified constant-admittance class. The finite-space examples check the algebra and do not establish a continuum limit.
+4. The unweighted mixed stored energy in Equation (AA.15) vanishes. The first spatial moment in Equation (AA.16) recovers the signed slope under the affine law and common calibration. Equation (AA.18) tests affinity separately from the common intercept assumption.
+
+The 3.27 verification archive preserves the first 51 programs and the earlier map. Earlier ZIP files retain the maps current when they were made.
+
+## From the boundary flux to the optical coefficient
+
+Read Equation (Y.16) together with Appendix Z on pages 233–239. All 554 earlier equation numbers and page locations are preserved.
+
+1. Equations (Z.1)–(Z.4) distinguish the signed source flux from the part of the optical displacement that reverses with the applied magnetic field. Rescaling a dual source also changes the voltage.
+2. Equations (Z.5)–(Z.8) derive the required mixed voltage and magnetic derivative of the stationary action. Evaluating it in an assumed trial law returns the input coefficient.
+3. Proposition Z.1 gives the finite-order local transfer restriction. Its comparison of the two preparations needs the specified harmonic interpolation. Equations (Z.12)–(Z.13) provide two tests with matched geometric boundary data.
+4. Theorem Z.2 and Equation (Z.19) give a conditional zero and a quantitative bound using the interior magnetic field. Matching the prescribed normal flux alone is insufficient. The numerical rows check the equations at trial values and do not estimate a physical coefficient.
+
+The 3.26 ZIP preserves the first 50 programs. The 3.23 and 3.25 ZIP files preserve their original maps. The 3.24 public release is unchanged.
+
+## How to test the direct probe term
+
+Read Equation (37) on page 22 and Appendix Y on pages 227–232 together. The original 537 equation numbers and page locations are unchanged. The new 17 equations concern the same paper and use the same reference list.
+
+1. Proposition Y.1 counts the allowed mixed densities. The full transverse family and fixed admittance retain one signed term on general preparations and on the two self-duality branches. An allowed term can have a zero coefficient.
+2. Equations (Y.5)–(Y.8) construct six compact exact fields. The signed sum removes every trace-free part of the action Hessian. The 36 paired derivatives separate an interior coupling from a pure boundary convention. Their physical use requires independent control of the fields and knowledge of the action or the driven currents.
+3. Theorem Y.3 shows when a grounded specimen has a magnetic work that is strictly increasing in the squared coupling. The value from the bare reciprocal field alone cannot replace the registered electromagnetic work.
+4. In the prescribed two-profile test, Equation (Y.16) uses right-face displacement fluxes for opposite normal source preparations. A separate voltage calibration removes the common admittance. Equation (Y.17) compares this answer with the work on a varying homogeneous branch. The numerical rows are sign checks. None uses the observed sky angle to choose the coefficient.
+
+The 3.25 ZIP supplies all 49 programs. The PDF retains the historical 3.23 ZIP alongside it for the earlier page map. The separate 3.24 release is unchanged.
 
 ## What changes in version 3.24
 

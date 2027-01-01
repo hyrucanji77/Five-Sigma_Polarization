@@ -1,0 +1,10 @@
+Finite-drive stress balance, homogeneous trace rank zero and singular conformal Hessian passed.
+Six independent conserved traces with vanishing end traction passed.
+32 exact trace and tensor rank pairs, bordered reaction and end-force expansion passed.
+380 independent wave and end-force checks, 16 recoveries and 4 zero controls passed.
+24 continuous-profile curl and complex-amplitude checks passed in three finite rank matrices.
+Normal graph, current work, three stress tensors and pressure-ratio derivatives passed.
+30 three-drive pressure inversions and 8 two-depth phase checks passed.
+Clamped normal displacements and pressure profiles agree in three rank checks.
+24 two-frequency inversions, 3 zero cases and two unequal-mask rank drops passed.
+Eight truncated-rank bounds passed for the normalized spatial kernel.

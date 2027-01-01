@@ -1,0 +1,6 @@
+Symbolic series, support bound, free projection and inverse identities passed.
+20 intensity and channel cases passed for depth, traction and four readings.
+30 finite nulls and 30 local derivative ratios passed for three optical laws.
+60 conormal and fractional intensity checks passed, including zero sensitivity.
+Nonlinear apparent unit-slope limit at small drive: 0.0664718772827
+Synthetic controls only. A physical coefficient has not been inferred.

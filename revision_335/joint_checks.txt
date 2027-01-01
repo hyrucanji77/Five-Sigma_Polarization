@@ -1,0 +1,6 @@
+Exact bordered rank, dual constraints, Taylor terms, profile moments and energy checks passed.
+Finite stationary matrix and independent constrained solves agree, including both signs and tilted clocks.
+Static to low-frequency identity passed on five profiles, including two nonmonotone contrasts.
+35 signed load inversions and two forward force derivatives agree with the kernel.
+12 wave solves agree with separate shooting, mean reciprocal flux and optical flux balance.
+The two fixed opposite responses exchange circular channels. No fitted or observed inputs.

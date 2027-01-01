@@ -1,0 +1,9 @@
+Shifted curls, energy, angular evolution and integrated identity passed.
+Six paired oscillatory modes passed at t=1, with J=0 and J=0.15.
+Cutoff, left drive, simple zero and handedness reversal passed.
+Nonlinear gap coefficient for xi=0.35: -15.9689554.
+Direct scaled gap errors in descending drive order: -15.9758, -15.9723, -15.9706, -15.9698
+120 pressure controls passed for node derivatives, nonlinear readout and null slope.
+40 affine five-reading pressure reconstructions passed.
+Three profiles passed finite-drive low-frequency and weak high-mode controls.
+30 reference controls passed. Clock derivatives and path coefficients passed.

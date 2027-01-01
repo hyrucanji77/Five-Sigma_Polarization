@@ -1,0 +1,5 @@
+Exact stress, divergence, dual variations, phase and kernel identities passed.
+31 two-polarization profiles passed, including cutoff, transparency, a sample node and zero.
+27 nonzero signed inversions passed with unequal factorizable gains.
+Six finite-drive derivative tests passed using the reciprocal exit shear and boundary work.
+Fixed mathematical controls only. No measured or inferred physical coupling.

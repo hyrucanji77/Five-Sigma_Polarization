@@ -1,0 +1,6 @@
+Exact metric and conormal derivatives, shear projection and finite inversion passed.
+30 weak problems passed for the stress, integrated balance and fixed-lead work.
+30 phase pairs passed on each of the ramp and flat profiles.
+10 finite sequences with prescribed mean recovered the exit derivative.
+10 fixed-conormal comparisons passed at two levels with different detector gains.
+All numbers are controls. No universal slope inferred from these tests.

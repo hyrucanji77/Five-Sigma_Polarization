@@ -1,0 +1,16 @@
+# Keep the private manuscript sources and Overleaf projects out of public releases.
+*.[tT][eE][xX]
+*[Oo][Vv][Ee][Rr][Ll][Ee][Aa][Ff]*.[zZ][iI][pP]
+*[Oo][Vv][Ee][Rr][Ll][Ee][Aa][Ff]*/
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+
+# Local verification environments and Python caches
+.venv/
+__pycache__/
+*.py[cod]

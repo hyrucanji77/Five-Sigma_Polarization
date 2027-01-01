@@ -8,3 +8,4 @@ references.bib -text
 *.zip binary
 program_checksums.sha256 -text
 SHA256SUMS -text
+SUPPLEMENT.sha256 -text
